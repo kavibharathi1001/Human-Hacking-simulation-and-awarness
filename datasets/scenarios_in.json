@@ -1,0 +1,1138 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-13",
+  "jurisdiction": "India",
+  "scenarios": [
+    {
+      "id": "in-digital-arrest-001",
+      "category": "impersonation_coercion",
+      "channel": "phone_and_video_call",
+      "difficulty": "intermediate",
+      "target_audience": [
+        "general_public",
+        "senior_citizens",
+        "students"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Fake Customs Parcel to 'Digital Arrest' Video Call",
+        "ta": "போலி சுங்க பார்சல் மற்றும் 'டிஜிட்டல் அரெஸ்ட்' வீடியோ அழைப்பு"
+      },
+      "summary": {
+        "en": "Fraudsters pose as courier staff and law enforcement officers over video call, claiming a contraband parcel was sent in your name and demanding a 'RBI verification transfer'.",
+        "ta": "உங்கள் பெயரில் சட்டவிரோத பார்சல் அனுப்பப்பட்டதாகக் கூறி, போலி காவல்துறை/CBI அதிகாரிகள் போல் வீடியோ அழைப்பில் மிரட்டி பணம் பறிக்கும் மோசடி."
+      },
+      "psychology_triggers": [
+        "authority",
+        "fear",
+        "isolation",
+        "urgency"
+      ],
+      "red_flags": {
+        "en": [
+          "Threat of immediate arrest over a phone or video call ('Digital Arrest' does not exist in Indian law).",
+          "Demand to stay continuously on camera and not inform family members or lawyers.",
+          "Pressure to transfer money to a 'secret RBI or Supreme Court verification account'."
+        ],
+        "ta": [
+          "வீடியோ அழைப்பு மூலம் கைது செய்வதாக மிரட்டுதல் (இந்திய சட்டத்தில் 'டிஜிட்டல் அரெஸ்ட்' என்ற முறையே இல்லை).",
+          "கேமராவை அணைக்கக் கூடாது என்றும் குடும்பத்தாரிடம் சொல்லக் கூடாது என்றும் தனிமைப்படுத்துதல்.",
+          "'RBI சரிபார்ப்பு கணக்கிற்கு' பணம் அனுப்பினால் திருப்பித் தருவோம் எனக் கூறுதல்."
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66D (Cheating by personation using computer resource)"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)",
+          "Section 319 (Cheating by personation)",
+          "Section 308 (Extortion)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Disconnect the call immediately. Police, CBI, ED, or courts never conduct 'digital arrests'.",
+          "Report the caller number or WhatsApp account on DoT Sanchar Saathi Chakshu (https://sancharsaathi.gov.in/sfc).",
+          "If money was transferred, dial 1930 immediately and file a complaint at https://cybercrime.gov.in."
+        ],
+        "ta": [
+          "உடனே அழைப்பைத் துண்டிக்கவும். காவல்துறை, CBI, ED அல்லது நீதிமன்றங்கள் வீடியோ அழைப்பில் கைது செய்வதில்லை.",
+          "சந்தேகத்திற்குரிய அழைப்பு/வாட்ஸ்அப் எண்ணை Sanchar Saathi Chakshu (https://sancharsaathi.gov.in/sfc) தளத்தில் புகாரளிக்கவும்.",
+          "பணம் இழந்திருந்தால் உடனே 1930 என்ற எண்ணிற்கு அழைத்து https://cybercrime.gov.in தளத்தில் புகார் பதிவு செய்யவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "Ministry of Home Affairs (I4C) / Press Information Bureau",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570",
+        "secondary_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2082761",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-upi-collect-002",
+      "category": "payment_deception",
+      "channel": "upi_and_messaging",
+      "difficulty": "beginner",
+      "target_audience": [
+        "general_public",
+        "students",
+        "small_merchants"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "UPI Collect Request Disguised as Buyer Payment / Refund",
+        "ta": "பணம் பெறுவதாக ஏமாற்றும் UPI Collect Request மோசடி"
+      },
+      "summary": {
+        "en": "A fake buyer or support agent sends a UPI Collect Request or QR code and claims you must tap 'Pay' and enter your UPI PIN to receive ₹12,500.",
+        "ta": "பொருள் வாங்குபவர் போல் நடித்து, ₹12,500 உங்கள் கணக்கிற்கு வர UPI கோரிக்கையை ஏற்று PIN எண்ணை உள்ளிடச் சொல்லும் மோசடி."
+      },
+      "psychology_triggers": [
+        "trust",
+        "urgency",
+        "greed_relief",
+        "habit_autopilot"
+      ],
+      "red_flags": {
+        "en": [
+          "Asking you to enter your UPI PIN to RECEIVE money (UPI PIN is only ever required to SEND money).",
+          "Claiming an individual buyer sent a UPI Collect Request (NPCI discontinued P2P collect requests effective Oct 1, 2025).",
+          "Rushing you with a countdown timer or fake 'transaction pending' screenshot."
+        ],
+        "ta": [
+          "பணம் பெறுவதற்கு UPI PIN உள்ளிடச் சொல்வது (பணம் அனுப்ப மட்டுமே UPI PIN தேவை; பெறத் தேவையில்லை).",
+          "தனிநபர் ஒருவர் UPI Collect Request அனுப்பியதாகக் கூறுவது (NPCI விதிகளின்படி P2P Collect Request நிறுத்தப்பட்டுள்ளது).",
+          "உடனே ஏற்காவிட்டால் பணம் திரும்பிவிடும் என அவசரப்படுத்துவது."
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66C (Identity theft)",
+          "Section 66D (Cheating by personation using computer resource)"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Decline or ignore the UPI Collect Request immediately. Declining costs nothing.",
+          "Never scan a QR code or enter your UPI PIN to receive money or refunds.",
+          "If debited, contact your bank immediately, dial 1930, and report at https://cybercrime.gov.in."
+        ],
+        "ta": [
+          "அந்த UPI கோரிக்கையை உடனே நிராகரிக்கவும் (Decline). நிராகரிப்பதால் எந்த இழப்பும் இல்லை.",
+          "பணம் அல்லது ரீஃபண்ட் பெற ஒருபோதும் QR குறியீட்டை ஸ்கேன் செய்யவோ UPI PIN உள்ளிடவோ வேண்டாம்.",
+          "பணம் கழிக்கப்பட்டிருந்தால் உடனே வங்கியைத் தொடர்புகொண்டு 1930 எண்ணில் அழைத்து https://cybercrime.gov.in தளத்தில் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "NPCI Fraud Awareness / UPI Consolidated Circular v1.0",
+        "source_url": "https://www.npci.org.in/fraud-awareness",
+        "secondary_url": "https://sancharsaathi.gov.in/sfc",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-task-scam-003",
+      "category": "job_and_task_fraud",
+      "channel": "telegram_and_upi",
+      "difficulty": "beginner",
+      "target_audience": [
+        "students",
+        "jobseekers",
+        "homemakers"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Telegram 'Like & Earn' Part-Time Task Scam",
+        "ta": "டெலிகிராம் 'லைக் செய்து சம்பாதியுங்கள்' பகுதிநேர வேலை மோசடி"
+      },
+      "summary": {
+        "en": "Unsolicited HR message pays ₹150 first for liking videos, then demands a 'VIP prepaid task' deposit.",
+        "ta": "வீடியோக்களுக்கு லைக் போட்டால் தினம் ₹1,500 எனக் கூறி முதலில் ₹150 கொடுத்து, பின்னர் 'VIP டெபாசிட்' கேட்கும் மோசடி."
+      },
+      "psychology_triggers": [
+        "reciprocity",
+        "social_proof",
+        "sunk_cost_fallacy"
+      ],
+      "red_flags": {
+        "en": [
+          "Asking for a prepaid deposit to unlock job earnings",
+          "Small ₹100-₹500 initial bait payout"
+        ],
+        "ta": [
+          "வேலை செய்ய முன்பணம் அல்லது VIP டெபாசிட் கேட்பது",
+          "நம்பிக்கை ஏற்படுத்த முதலில் ₹100-₹500 அனுப்புவது"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66D (Cheating by personation)"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)",
+          "Section 111 (Organised crime)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Exit group immediately; dial 1930 and file under Online Job Fraud at https://cybercrime.gov.in."
+        ],
+        "ta": [
+          "உடனே குழுவிலிருந்து வெளியேறி, பணம் இழந்தால் 1930 அழைத்து https://cybercrime.gov.in தளத்தில் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "MHA I4C Job Fraud Advisory & NCRP",
+        "source_url": "https://cybercrime.gov.in",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-apk-voice-004",
+      "category": "malware_and_ai_impersonation",
+      "channel": "whatsapp_apk_and_voice_call",
+      "difficulty": "intermediate",
+      "target_audience": [
+        "general_public",
+        "senior_citizens"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Fake Government-Scheme APK & AI Voice-Clone Lure",
+        "ta": "போலி அரசுத் திட்ட APK மற்றும் AI குரல் நகல் மோசடி"
+      },
+      "summary": {
+        "en": "WhatsApp forward sends a fake government `.apk` file followed by an urgent AI-cloned relative voice call.",
+        "ta": "வாட்ஸ்அப்பில் போலி அரசுத் திட்ட `.apk` கோப்பை அனுப்பி, தொடர்ந்து உறவினர் குரலில் AI அழைப்பு மூலம் பணம் கேட்கும் மோசடி."
+      },
+      "psychology_triggers": [
+        "authority",
+        "panic",
+        "urgency"
+      ],
+      "red_flags": {
+        "en": [
+          "Official government apps are never sent as WhatsApp `.apk` files",
+          "Unknown number mimicking a relative's voice"
+        ],
+        "ta": [
+          "அரசு செயலிகள் வாட்ஸ்அப்பில் `.apk` கோப்பாக வராது",
+          "அறியாத எண்ணில் உறவினர் குரல் போலப் பேசி அவசரப் பணம் கேட்பது"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66 (Computer offences)",
+          "Section 66D (Personation)"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Delete `.apk` files; call relatives back on saved numbers; report at https://cybercrime.gov.in or dial 1930."
+        ],
+        "ta": [
+          "`.apk` கோப்புகளை நீக்கி, உறவினரின் சேமித்த எண்ணில் உறுதிசெய்து, https://cybercrime.gov.in அல்லது 1930-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "PIB PRID 2347847 & CERT-In CIAD-2024-0060",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347847",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "pro-bec-thread-005",
+      "category": "business_email_compromise",
+      "channel": "corporate_email_thread",
+      "difficulty": "advanced",
+      "target_audience": [
+        "finance_teams",
+        "executives",
+        "soc_analysts"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Vendor Thread Hijacking & Business Email Compromise (BEC)",
+        "ta": "சப்ளையர் மின்னஞ்சல் ஊடுருவல் & BEC நிதி மோசடி"
+      },
+      "summary": {
+        "en": "Compromised supplier mailbox replies inside an active invoice thread asking to route ₹28.4 Lakh RTGS to a new account.",
+        "ta": "உண்மையான சப்ளையர் மின்னஞ்சல் உரையாடலில் ₹28.4 லட்சம் RTGS பணத்தை புதிய கணக்கிற்கு மாற்றச் சொல்லும் BEC தாக்குதல்."
+      },
+      "psychology_triggers": [
+        "genuine_thread_trust",
+        "deadline_urgency",
+        "out_of_band_redirection"
+      ],
+      "red_flags": {
+        "en": [
+          "Sudden bank-account change right before settlement",
+          "New phone number inside suspicious email"
+        ],
+        "ta": [
+          "பணம் செலுத்தும் நேரத்தில் திடீர் வங்கிக் கணக்கு மாற்றம்",
+          "மின்னஞ்சலில் புதிய தொலைபேசி எண்"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66C",
+          "Section 66D",
+          "Section 70B (CERT-In 6-hr reporting)"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Verify via ERP-master phone callback; dial 1930 and report technical breach to CERT-In (incident@cert-in.org.in)."
+        ],
+        "ta": [
+          "ERP பதிவில் உள்ள எண்ணில் உறுதிசெய்து, 1930 மற்றும் CERT-In (incident@cert-in.org.in)-க்குப் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "CERT-In Advisory CIAD-2026-0037",
+        "source_url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0037",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "pro-oauth-device-006",
+      "category": "oauth_and_token_hijack",
+      "channel": "enterprise_oauth_device_code",
+      "difficulty": "advanced",
+      "target_audience": [
+        "engineers",
+        "soc_analysts",
+        "it_admins"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "OAuth Device-Code Phishing & Session Token Hijack",
+        "ta": "OAuth Device-Code Phishing & Session Token திருட்டு"
+      },
+      "summary": {
+        "en": "Partner PDF/QR opens genuine Microsoft device-code auth page to trick staff into granting attacker-controlled OAuth tokens.",
+        "ta": "பங்குதாரர் PDF/QR மூலம் உண்மையான உள்நுழைவுப் பக்கத்தில் Device Code உள்ளிட வைத்து OAuth Token திருடும் நவீனத் தாக்குதல்."
+      },
+      "psychology_triggers": [
+        "legitimate_domain_blindness",
+        "qr_indirection",
+        "mfa_bypass"
+      ],
+      "red_flags": {
+        "en": [
+          "Unexpected OAuth Device Code from email/PDF/QR",
+          "Password reset alone does not revoke active OAuth refresh tokens"
+        ],
+        "ta": [
+          "மின்னஞ்சல்/QR வழியாக வரும் எதிர்பாராத Device Code",
+          "கடவுச்சொல் மாற்றம் மட்டும் OAuth Token-ஐ ரத்து செய்யாது"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66",
+          "Section 70B (CERT-In 6-hr reporting)"
+        ],
+        "bns_2023": [
+          "Section 318"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Revoke all OAuth tokens/sessions, remove rogue devices, enforce FIDO2 MFA, report to CERT-In within 6 hours."
+        ],
+        "ta": [
+          "அனைத்து OAuth Token-களையும் ரத்து செய்து, FIDO2 MFA அமல்படுத்தி, 6 மணி நேரத்திற்குள் CERT-In-க்குப் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "CERT-In Advisory CIAD-2026-0037",
+        "source_url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0037",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-kyc-screenshare-007",
+      "category": "utility_kyc_and_screenshare",
+      "channel": "sms_and_remote_access",
+      "difficulty": "beginner",
+      "target_audience": [
+        "general_public",
+        "senior_citizens"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Fake Electricity Bill / Bank KYC & Screen-Sharing App Scam",
+        "ta": "போலி மின்சாரக் கட்டணம் / வங்கி KYC & திரைப் பகிர்வு (AnyDesk) மோசடி"
+      },
+      "summary": {
+        "en": "Urgent SMS warns power will be cut tonight at 9:30 PM and pushes victims to install AnyDesk/QuickSupport.",
+        "ta": "இன்று இரவு 9:30-க்கு மின்சாரம் துண்டிக்கப்படும் என SMS அனுப்பி AnyDesk நிறுவச் சொல்லும் மோசடி."
+      },
+      "psychology_triggers": [
+        "urgency",
+        "loss_aversion",
+        "remote_access_hijack"
+      ],
+      "red_flags": {
+        "en": [
+          "Disconnection SMS from personal 10-digit mobile number",
+          "Asking to install AnyDesk/QuickSupport"
+        ],
+        "ta": [
+          "தனிநபர் எண்ணிலிருந்து வரும் மின்சாரத் துண்டிப்பு SMS",
+          "AnyDesk/QuickSupport நிறுவச் சொல்வது"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66C",
+          "Section 66D"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Never install screen-sharing apps for support; report on Chakshu and dial 1930 if debited."
+        ],
+        "ta": [
+          "திரைப் பகிர்வு செயலிகளை நிறுவாதீர்கள்; Chakshu மற்றும் 1930-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "DoT Sanchar Saathi (Chakshu) & RBI",
+        "source_url": "https://sancharsaathi.gov.in/sfc",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-qr-jumpdeposit-008",
+      "category": "upi_jump_deposit",
+      "channel": "phone_and_upi",
+      "difficulty": "beginner",
+      "target_audience": [
+        "general_public",
+        "small_merchants"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "UPI 'Jump Deposit' & Fake Cashback QR Code Scam",
+        "ta": "UPI 'Jump Deposit' மற்றும் போலி Cashback QR குறியீடு மோசடி"
+      },
+      "summary": {
+        "en": "Small accidental credit bait followed by a rushed call to approve a much larger UPI debit request.",
+        "ta": "சிறிய தொகை வந்ததாகக் கூறி அவசரப்படுத்திப் பெரிய UPI தொகையைக் கழிக்கும் மோசடி."
+      },
+      "psychology_triggers": [
+        "sympathy",
+        "small_credit_distraction",
+        "urgency"
+      ],
+      "red_flags": {
+        "en": [
+          "Stranger rushing you to approve a UPI popup or scan QR to return money"
+        ],
+        "ta": [
+          "பணம் திருப்பி அனுப்ப QR ஸ்கேன் செய்யவோ கோரிக்கை ஏற்கவோ அவசரப்படுத்துவது"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66D"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Verify bank passbook independently; never scan QR or enter UPI PIN to receive/adjust money."
+        ],
+        "ta": [
+          "வங்கி இருப்பைத் தனியாகச் சரிபார்க்கவும்; பணம் பெற QR/PIN பயன்படுத்தாதீர்கள்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "DoT Sanchar Saathi & NPCI",
+        "source_url": "https://sancharsaathi.gov.in/",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-echallan-parcel-009",
+      "category": "phishing_and_smishing",
+      "channel": "sms_link_and_apk",
+      "difficulty": "beginner",
+      "target_audience": [
+        "general_public",
+        "vehicle_owners"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Fake Traffic e-Challan & Undeliverable Parcel Link Scam",
+        "ta": "போலி போக்குவரத்து e-Challan மற்றும் பார்சல் டெலிவரி இணைப்பு மோசடி"
+      },
+      "summary": {
+        "en": "SMS threatens court warrant for a ₹500 traffic fine via lookalike `.xyz` link or malicious `.apk`.",
+        "ta": "₹500 அபராதம் எனக் கூறி போலி `.xyz` இணைப்பு அல்லது `.apk` அனுப்பும் மோசடி."
+      },
+      "psychology_triggers": [
+        "court_threat",
+        "small_amount_bait",
+        "domain_spoofing"
+      ],
+      "red_flags": {
+        "en": [
+          "Non-`.gov.in` links for traffic challans",
+          "`.apk` file attachments"
+        ],
+        "ta": [
+          "`.gov.in` இல்லாத போலி இணைப்புகள்",
+          "`.apk` கோப்பு இணைப்புகள்"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66C",
+          "Section 66D"
+        ],
+        "bns_2023": [
+          "Section 318 (Cheating)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Verify only on echallan.parivahan.gov.in; report SMS on Chakshu and dial 1930 if debited."
+        ],
+        "ta": [
+          "echallan.parivahan.gov.in தளத்தில் மட்டுமே சரிபார்க்கவும்; Chakshu & 1930-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "DoT Sanchar Saathi",
+        "source_url": "https://sancharsaathi.gov.in/",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-sextortion-loan-010",
+      "category": "extortion_and_loan_apps",
+      "channel": "whatsapp_and_malicious_apps",
+      "difficulty": "intermediate",
+      "target_audience": [
+        "general_public",
+        "students"
+      ],
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Predatory Instant Loan App & Sextortion Blackmail Defense",
+        "ta": "போலி உடனடிக் கடன் செயலி & வீடியோ மிரட்டல் (Sextortion) பாதுகாப்பு"
+      },
+      "summary": {
+        "en": "Blackmailers threaten to send morphed photos or harvested loan-app contacts unless ₹15,000 is paid.",
+        "ta": "தொடர்பு எண்கள் அல்லது எடிட் செய்த படங்களைக் காட்டி பணம் கேட்டு மிரட்டும் மோசடி."
+      },
+      "psychology_triggers": [
+        "shame_fear",
+        "ultimatum_urgency",
+        "contact_leverage"
+      ],
+      "red_flags": {
+        "en": [
+          "7-day loan apps requesting Contacts/Gallery access",
+          "Demanding money to 'delete' clips"
+        ],
+        "ta": [
+          "தொடர்பு எண்கள் அனுமதி கேட்கும் கடன் செயலிகள்",
+          "படங்களை அழிக்கப் பணம் கேட்பது"
+        ]
+      },
+      "legal_mapping": {
+        "it_act_2000": [
+          "Section 66E (Privacy violation)",
+          "Section 67"
+        ],
+        "bns_2023": [
+          "Section 308 (Extortion)"
+        ]
+      },
+      "official_action_steps": {
+        "en": [
+          "Never pay blackmail; preserve screenshots and report immediately on cybercrime.gov.in or 1930."
+        ],
+        "ta": [
+          "பணம் கொடுக்காதீர்கள்; ஆதாரங்களைச் சேமித்து cybercrime.gov.in அல்லது 1930-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "DoT Sanchar Saathi & MHA I4C",
+        "source_url": "https://cybercrime.gov.in",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-mule-job-011",
+      "category": "financial_and_job_fraud",
+      "channel": "Citizen · Fake Job & Bank Mule",
+      "difficulty": "intermediate",
+      "target_audience": "citizen",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "High-Package Simple Job & Bank Details 'Money Mule' Trap",
+        "ta": "அதிக சம்பள எளிய வேலை & வங்கி விவரங்கள் திருடும் 'Money Mule' பொறி"
+      },
+      "summary": {
+        "en": "A fake HR recruiter on a job portal/WhatsApp offers ₹65,000/month for simple data entry—then asks for your bank account, ATM card, or netbanking OTP to 'activate salary routing'.",
+        "ta": "எளிய வேலைக்கு மாதம் ₹65,000 சம்பளம் என ஆசை காட்டி, 'சம்பளக் கணக்கு சரிபார்ப்பு' என்ற பெயரில் உங்கள் வங்கிக் கணக்கு, ATM மற்றும் OTP விவரங்களைக் கேட்கும் மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "High Package / Low Effort",
+          "No-Interview Urgency",
+          "Money Mule Recruitment"
+        ],
+        "ta": [
+          "குறைந்த வேலைக்கு அதிக சம்பளம்",
+          "நேர்முகத் தேர்வு இல்லாத அவசரம்",
+          "Money Mule ஆட்சேர்ப்பு"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "₹50,000–₹85,000/month promised for simple data entry or 'payment forwarding' without an interview.",
+          "Asking for netbanking login, ATM card/PIN, SIM card, or asking you to open a new bank account for them.",
+          "Demanding a 'refundable' registration, laptop, or KYC fee on a lookalike job site."
+        ],
+        "ta": [
+          "நேர்முகத் தேர்வின்றி எளிய வேலைக்கு ₹50,000–₹85,000 சம்பளம் என ஆசை காட்டுவது.",
+          "வங்கி உள்நுழைவு, ATM கார்டு, SIM அல்லது புதிய வங்கிக் கணக்கு திறந்து தரச் சொல்வது.",
+          "போலி வேலை இணையதளத்தில் பதிவு கட்டணம் கேட்பது."
+        ]
+      },
+      "legal_mapping": {
+        "en": "BNS 2023: Sec 318 (Cheating), Sec 317 (Receiving stolen property) · PMLA 2002 (Money Laundering)",
+        "ta": "BNS 2023: பிரிவு 318 (மோசடி), பிரிவு 317 · PMLA 2002 (பணமோசடி)"
+      },
+      "official_action_steps": {
+        "en": [
+          "NEVER share netbanking logins, ATM cards, or let anyone use your bank account to receive/forward money.",
+          "Verify job offers only via the company's official `@company.com` email and official careers page.",
+          "Report fake recruiters on Sanchar Saathi Chakshu (`sancharsaathi.gov.in/sfc`) and `cybercrime.gov.in`."
+        ],
+        "ta": [
+          "உங்கள் வங்கிக் கணக்கு, ATM கார்டு அல்லது உள்நுழைவு விவரங்களை ஒருபோதும் யாருக்கும் கொடுக்காதீர்கள்.",
+          "நிறுவனத்தின் அதிகாரப்பூர்வ இணையதளம் மூலம் மட்டுமே வேலை வாய்ப்பை உறுதிசெய்யுங்கள்.",
+          "Chakshu (`sancharsaathi.gov.in/sfc`) மற்றும் `cybercrime.gov.in`-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "MHA I4C Suspect Registry (PRID 2297626) & Supreme Court Mule SOP (Aug 2026)",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297626",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-crypto-freelance-012",
+      "category": "financial_and_job_fraud",
+      "channel": "Citizen · Fake Crypto & Freelance Site",
+      "difficulty": "intermediate",
+      "target_audience": "citizen",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Fake Crypto Trading & Freelancing Site 'Withdrawal Tax' Scam",
+        "ta": "போலி கிரிப்டோ & ஃப்ரீலான்ஸ் தள 'Withdrawal Tax' மோசடி"
+      },
+      "summary": {
+        "en": "A slick fake freelancing or crypto site shows ₹1,80,000 in 'earned profits' on your dashboard—but locks the Withdraw button unless you pay a ₹24,000 'TDS / Wallet Verification Fee'.",
+        "ta": "போலி கிரிப்டோ அல்லது ஃப்ரீலான்ஸ் தளத்தில் ₹1,80,000 லாபம் இருப்பதாகக் காட்டி, அதை எடுக்க ₹24,000 'TDS / சரிபார்ப்புக் கட்டணம்' செலுத்தச் சொல்லும் மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "Fake Profit Dashboard",
+          "Sunk-Cost 'TDS / Unlock' Fee",
+          "Lookalike Domain (.vip/.xyz)"
+        ],
+        "ta": [
+          "போலி லாபத் திரை",
+          "பணம் எடுக்க வரி கட்டச் சொல்லுதல்",
+          "போலி இணைய முகவரி"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "Platforms demanding upfront 'TDS', 'gas fee', or 'wallet verification' deposits to release your own earnings.",
+          "Guaranteed daily crypto returns or freelance payouts far above market rates.",
+          "Unregulated domains (`.vip`, `.top`, `.xyz`) not registered with SEBI or FIU-IND."
+        ],
+        "ta": [
+          "சம்பாதித்த பணத்தை எடுக்க முன்பணம் (TDS / வரி) கட்டச் சொல்வது.",
+          "உறுதியான அதிக கிரிப்டோ லாபம் அல்லது மிக அதிக ஃப்ரீலான்ஸ் ஊதியம்.",
+          "SEBI அல்லது FIU-IND பதிவு இல்லாத `.vip` / `.xyz` போன்ற போலி தளங்கள்."
+        ]
+      },
+      "legal_mapping": {
+        "en": "IT Act 2000: Sec 66D · BNS 2023: Sec 318 · PMLA / FEMA Guidelines (RBI / FIU-IND)",
+        "ta": "IT சட்டம் 2000: பிரிவு 66D · BNS 2023: பிரிவு 318"
+      },
+      "official_action_steps": {
+        "en": [
+          "STOP sending money immediately—never pay 'one last fee' to unlock a frozen balance.",
+          "Save all UTR numbers, crypto wallet addresses, URLs, and chat screenshots.",
+          "Report immediately on `1930` and `cybercrime.gov.in` under Financial Fraud."
+        ],
+        "ta": [
+          "உடனடியாகப் பணம் அனுப்புவதை நிறுத்துங்கள்—ஒருபோதும் 'கடைசி கட்டணம்' கட்டாதீர்கள்.",
+          "UTR எண், கிரிப்டோ வாலட் முகவரி மற்றும் சாட் ஸ்கிரீன்ஷாட்களைச் சேமிக்கவும்.",
+          "`1930` மற்றும் `cybercrime.gov.in`-ல் உடனே புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "Union Bank AI Cyber Fraud Booklet (Nov 2026) & FBI Crypto Job Advisory",
+        "source_url": "https://www.unionbankofindia.bank.in/pdf/cyber-security-customer-awareness-booklet-vol-vi.pdf",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "pro-discord-dev-013",
+      "category": "enterprise_and_developer_security",
+      "channel": "Pro / Dev · Discord Scam & Token Theft",
+      "difficulty": "advanced",
+      "target_audience": "pro",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Discord High-Package Web3 Job, QR Login & InfoStealer Trap",
+        "ta": "Discord அதிக சம்பள Web3 வேலை, QR உள்நுழைவு & InfoStealer பொறி"
+      },
+      "summary": {
+        "en": "A recruiter or hacked friend on Discord offers a $120k/yr remote dev role (or warns they 'accidentally reported' you)—and asks you to scan a verification QR or run a test GitHub repo / `.exe`.",
+        "ta": "Discord-ல் அதிக சம்பள வேலை வாய்ப்பு அல்லது 'உங்கள் கணக்கு மீது தவறுதலாகப் புகார் கொடுத்துவிட்டேன்' எனக் கூறி, QR ஸ்கேன் செய்யவோ போலி கோப்பை இயக்கவோ சொல்லும் மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "Lucrative Remote Package",
+          "Social Proof (Hacked Friend)",
+          "QR Auth & Supply-Chain Trap"
+        ],
+        "ta": [
+          "அதிக சம்பள ஆசை",
+          "நண்பரின் ஹேக் செய்யப்பட்ட கணக்கு",
+          "QR & குறியீட்டுப் பொறி"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "Any Discord bot or DM asking you to scan a QR code with the Discord mobile app.",
+          "Recruiters pushing you to run `.exe` game builds or uninspected `npm`/`pip` repos on your primary machine.",
+          "'I accidentally reported your account—message this Discord admin immediately' DMs."
+        ],
+        "ta": [
+          "Discord மொபைல் செயலியில் QR குறியீட்டை ஸ்கேன் செய்யச் சொல்லும் Bot அல்லது DM.",
+          "நேரடியாக `.exe` அல்லது சரிபார்க்காத `npm`/`pip` கோப்புகளை இயக்கச் சொல்வது.",
+          "'உங்கள் மீது தவறுதலாகப் புகார் கொடுத்துவிட்டேன், இந்த Admin-க்கு மெசேஜ் செய்யுங்கள்' என்ற செய்தி."
+        ]
+      },
+      "legal_mapping": {
+        "en": "IT Act 2000: Sec 43 & Sec 66 (Unauthorized access / malware) · Sec 66C (Identity theft)",
+        "ta": "IT சட்டம் 2000: பிரிவு 43, 66 (அங்கீகாரமற்ற அணுகல்) & 66C"
+      },
+      "official_action_steps": {
+        "en": [
+          "If exposed: immediately change your Discord password (which invalidates stolen tokens) and check Settings > Devices.",
+          "Run untrusted interview repos only inside an isolated container/VM with zero access to host `.env` or browser profiles.",
+          "Real Discord Trust & Safety notices appear ONLY in Settings > Account Standing—never via DM."
+        ],
+        "ta": [
+          "பாதிக்கப்பட்டால் உடனே Discord கடவுச்சொல்லை மாற்றி Settings > Devices-ல் அறியாத சாதனங்களை நீக்கவும்.",
+          "சந்தேகத்திற்குரிய குறியீடுகளைத் தனி Sandbox/VM-ல் மட்டுமே சோதிக்கவும்.",
+          "உண்மையான Discord எச்சரிக்கைகள் Settings > Account Standing-ல் மட்டுமே வரும், DM-ல் வராது."
+        ]
+      },
+      "provenance": {
+        "source_authority": "FBI IC3 Remote Job Advisory & CERT-In Malware / Token Theft Guidance",
+        "source_url": "https://www.fbi.gov/how-we-can-help-you/victim-services/national-crimes-and-victim-resources/cryptocurrency-job-scams",
+        "verified_date": "2026-12-13",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-aeps-biometric-014",
+      "category": "biometric_and_telecom_fraud",
+      "channel": "Citizen · Aadhaar & AePS Fraud",
+      "difficulty": "intermediate",
+      "target_audience": "citizen",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Aadhaar Fingerprint Cloning (AePS) & Biometric Lock Defense",
+        "ta": "ஆதார் கைரேகை நகல் (AePS) பணத் திருட்டு & Biometric Lock பாதுகாப்பு"
+      },
+      "summary": {
+        "en": "You suddenly receive a ₹10,000 bank debit SMS marked 'AEPS Cash Withdrawal' even though you never shared an OTP, PIN, or debit card—because scammers cloned your fingerprint from public property/registry records.",
+        "ta": "OTP, PIN அல்லது ATM கார்டு எதுவும் கொடுக்காமலேயே 'AEPS Withdrawal' என ₹10,000 எடுக்கப்பட்டதாக SMS வருகிறது—பத்திரப்பதிவு ஆவணங்களிலிருந்து கைரேகை நகலெடுத்து திருடும் மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "Silent Zero-OTP Debit",
+          "Public-Record Fingerprint Cloning",
+          "Follow-Up Recovery Bait"
+        ],
+        "ta": [
+          "OTP இல்லாத பணத் திருட்டு",
+          "பத்திர ஆவணக் கைரேகை நகல்",
+          "மீட்பு நாடக OTP பொறி"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "AePS withdrawals require ONLY your Aadhaar number and fingerprint—no OTP, PIN, or card.",
+          "Leaving Aadhaar biometrics unlocked permanently when you don't need daily fingerprint KYC.",
+          "Sharing unmasked Aadhaar photocopies at untrusted shops instead of Masked Aadhaar."
+        ],
+        "ta": [
+          "AePS பண எடுப்பிற்கு OTP, PIN தேவையில்லை—ஆதார் எண்ணும் கைரேகையும் போதும்.",
+          "தேவையில்லாத நேரத்தில் ஆதார் Biometric Lock போடாமல் திறந்து வைத்திருப்பது.",
+          "உண்மையான ஆதார் நகலைப் பதிலாக Masked Aadhaar பயன்படுத்தாமல் இருப்பது."
+        ]
+      },
+      "legal_mapping": {
+        "en": "IT Act 2000: Sec 66C (Identity theft) · Aadhaar Act 2016 (Biometric misuse) · BNS 2023: Sec 318",
+        "ta": "IT சட்டம் 2000: பிரிவு 66C · ஆதார் சட்டம் 2016 · BNS 2023: பிரிவு 318"
+      },
+      "official_action_steps": {
+        "en": [
+          "Lock your Aadhaar Biometrics right now at `myaadhaar.uidai.gov.in` or in the official UIDAI Aadhaar App (unlock only when needed).",
+          "Always share **Masked Aadhaar** (last 4 digits visible) for hotel/travel checks.",
+          "If unauthorized AePS debit occurs, dial `1930` immediately and ask your bank to disable AePS if unused."
+        ],
+        "ta": [
+          "இப்போதே `myaadhaar.uidai.gov.in` அல்லது அதிகாரப்பூர்வ UIDAI Aadhaar செயலியில் Biometric Lock செய்யுங்கள்.",
+          "விடுதி/பயண அடையாளத்திற்கு எப்போதும் **Masked Aadhaar** மட்டுமே கொடுங்கள்.",
+          "தவறான AePS பண எடுப்பு நடந்தால் உடனே `1930`-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "Gujarat Cyber Crime / I4C & UIDAI Biometric Lock Advisory",
+        "source_url": "https://gujaratcybercrime.org/Aadhaar_AePS_Fraud_Awareness.pdf",
+        "verified_date": "2026-12-14",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-trai1600-spoof-015",
+      "category": "biometric_and_telecom_fraud",
+      "channel": "Citizen · +1 600 Spoofed Bank Call",
+      "difficulty": "intermediate",
+      "target_audience": "citizen",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "TRAI 1600 Bank Call vs. '+1 600' Spoofed KYC Call Trap",
+        "ta": "TRAI 1600 வங்கி அழைப்பு vs '+1 600' போலி KYC அழைப்புப் பொறி"
+      },
+      "summary": {
+        "en": "You know Indian banks now use 1600-series numbers—so when a call arrives from '+1 6004129810' claiming your bank KYC expires in 24 hours, it looks official at a quick glance.",
+        "ta": "வங்கிகள் 1600 எண்ணில் அழைக்கும் எனத் தெரிந்ததைப் பயன்படுத்தி, '+1 6004129810' என்ற வெளிநாட்டு எண்ணிலிருந்து '24 மணி நேரத்தில் வங்கிக் கணக்கு முடங்கும்' என ஏமாற்றும் மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "Prefix Mimicry (+1 600 vs 1600)",
+          "24-Hour Account Freeze Fear",
+          "Caller ID Trust"
+        ],
+        "ta": [
+          "எண் ஒற்றுமைப் பொறி (+1 600 vs 1600)",
+          "24 மணி நேரக் கணக்கு முடக்கப் பயம்",
+          "Caller ID நம்பிக்கை"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "International prefix (`+1 600...` or `+92`) mimicking India's domestic `1600` banking series.",
+          "Any caller—even from a real-looking number—asking for an OTP, PIN, CVV, or screen share.",
+          "Urgent '24-hour KYC expiry' threats over voice call."
+        ],
+        "ta": [
+          "இந்திய `1600` எண் போல் தோன்றும் `+1 600...` போன்ற சர்வதேச எண்கள்.",
+          "எந்த எண்ணிலிருந்து அழைத்தாலும் OTP, PIN, CVV அல்லது திரைப் பகிர்வு கேட்பது.",
+          "'24 மணி நேரத்தில் KYC முடியும்' எனப் போனில் மிரட்டுவது."
+        ]
+      },
+      "legal_mapping": {
+        "en": "Telecommunications Act 2023 (Caller ID Spoofing) · IT Act 2000: Sec 66C, 66D",
+        "ta": "தொலைத்தொடர்புச் சட்டம் 2023 · IT சட்டம் 2000: பிரிவு 66C, 66D"
+      },
+      "official_action_steps": {
+        "en": [
+          "Check for `+1` before `600`: genuine TRAI `1600`/`1601` BFSI service calls are domestic Indian numbers without `+1`.",
+          "Never share OTPs or PINs on ANY incoming call—call the official number printed on the back of your debit/credit card.",
+          "Report suspected spoofed or international scam calls on `sancharsaathi.gov.in/sfc` (Chakshu)."
+        ],
+        "ta": [
+          "`600` முன் `+1` உள்ளதா எனப் பாருங்கள்—உண்மையான TRAI `1600` வங்கி அழைப்புகளில் `+1` வராது.",
+          "எந்த அழைப்பிலும் OTP/PIN சொல்லாதீர்கள்; உங்கள் ATM கார்டின் பின்புறம் உள்ள அதிகாரப்பூர்வ எண்ணில் அழைத்துச் சரிபாருங்கள்.",
+          "`sancharsaathi.gov.in/sfc` (Chakshu) தளத்தில் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "TRAI 1600-Series Direction & RBL Bank Safe Banking Alert (Oct 2026)",
+        "source_url": "https://www.rbl.bank.in/blog/banking/safe-banking/spoofed-calls-1600-series-how-to-protect-yourself",
+        "verified_date": "2026-12-14",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-loan-recovery-016",
+      "category": "global_and_telecom_fraud",
+      "channel": "Citizen · Fake Loan Waiver Call",
+      "difficulty": "intermediate",
+      "target_audience": "citizen",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Fake RBI Loan Waiver & Legal Notice Audio Call Scam",
+        "ta": "போலி RBI கடன் தள்ளுபடி & சட்ட நோட்டீஸ் குரல் அழைப்பு மோசடி"
+      },
+      "summary": {
+        "en": "A caller claims your personal/education loan qualifies for a special 70% RBI waiver—if you pay a ₹4,500 'NOC processing charge' right now before 5 PM.",
+        "ta": "உங்கள் கடனில் 70% தள்ளுபடி கிடைத்துள்ளது எனக் கூறி, மாலை 5 மணிக்குள் ₹4,500 'NOC கட்டணம்' செலுத்தச் சொல்லும் போலி அழைப்பு மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "70% Waiver Greed + Fear",
+          "15-Minute Deadline",
+          "Workplace Shame Threat"
+        ],
+        "ta": [
+          "70% தள்ளுபடி ஆசை",
+          "15 நிமிடக் கெடு",
+          "அலுவலக மிரட்டல்"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "Promises of 50%–70% RBI or government loan waivers over a phone call.",
+          "Demanding UPI transfers to personal/random IDs for 'NOC' or 'stamp duty'.",
+          "Threats to call your employer or relatives within 15 minutes."
+        ],
+        "ta": [
+          "போனில் 50%–70% RBI கடன் தள்ளுபடி தருவதாகக் கூறுவது.",
+          "NOC கட்டணம் எனத் தனிநபர் UPI-க்குப் பணம் அனுப்பச் சொல்வது."
+        ]
+      },
+      "legal_mapping": {
+        "en": "BNS 2023: Sec 318 (Cheating), Sec 308 (Extortion) · RBI Fair Practices Code",
+        "ta": "BNS 2023: பிரிவு 318, 308 · RBI விதிமுறைகள்"
+      },
+      "official_action_steps": {
+        "en": [
+          "Never pay 'NOC' or 'waiver fees' to any caller's UPI ID.",
+          "Verify loan offers strictly at your bank's official branch or app, and report harassment/fraud on `1930` / Chakshu."
+        ],
+        "ta": [
+          "எந்த அழைப்பாளரின் UPI-க்கும் 'NOC கட்டணம்' அனுப்பாதீர்கள்.",
+          "வங்கியின் அதிகாரப்பூர்வ கிளையில் மட்டுமே சரிபார்த்து `1930`/Chakshu-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "RBI Kehta Hai & MHA I4C Citizen Advisories",
+        "source_url": "https://cybercrime.gov.in",
+        "verified_date": "2026-12-15",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-sim-swap-017",
+      "category": "global_and_telecom_fraud",
+      "channel": "Citizen · IVR 'Press 9' & eSIM Swap",
+      "difficulty": "intermediate",
+      "target_audience": "citizen",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Automated 'TRAI SIM Disconnect (Press 9)' & eSIM Swap Call Scam",
+        "ta": "போலி 'TRAI SIM துண்டிப்பு (9 அழுத்தவும்)' & eSIM மாற்றும் மோசடி"
+      },
+      "summary": {
+        "en": "A robotic voice warns your mobile number will be disconnected in 2 hours—press 9 for support. On the line, they trick you into forwarding an eSIM activation SMS!",
+        "ta": "2 மணி நேரத்தில் உங்கள் மொபைல் எண் துண்டிக்கப்படும் எனப் போலி ரோபோ குரல் எச்சரித்து, '9 அழுத்தவும்' எனக் கூறி உங்கள் eSIM-ஐத் திருடும் மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "Robotic Authority Voice",
+          "2-Hour SIM Loss Panic",
+          "eSIM Hijack"
+        ],
+        "ta": [
+          "தானியங்கி அதிகாரக் குரல்",
+          "2 மணி நேர SIM துண்டிப்புப் பயம்",
+          "eSIM திருட்டு"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "Automated IVR calls claiming 'TRAI / DoT will disconnect your number in 2 hours, press 9'.",
+          "Asking you to forward an SMS or USSD code (`*21*...` / eSIM QR) to 'verify' your SIM.",
+          "Sudden 'No Service' on your SIM after speaking to an unknown caller."
+        ],
+        "ta": [
+          "'2 மணி நேரத்தில் எண் துண்டிக்கப்படும், 9 அழுத்தவும்' என வரும் ரோபோ அழைப்புகள்.",
+          "SIM பாதுகாப்பிற்கு SMS அல்லது eSIM QR பகிரச் சொல்வது."
+        ]
+      },
+      "legal_mapping": {
+        "en": "Telecommunications Act 2023 · IT Act 2000: Sec 66C (Identity Theft) & Sec 66D",
+        "ta": "தொலைத்தொடர்புச் சட்டம் 2023 · IT சட்டம் 2000: பிரிவு 66C, 66D"
+      },
+      "official_action_steps": {
+        "en": [
+          "Hang up on 'Press 9 TRAI' calls immediately and report on `sancharsaathi.gov.in/sfc`.",
+          "Check all SIMs issued on your Aadhaar at `tafcop.sancharsaathi.gov.in`."
+        ],
+        "ta": [
+          "'9 அழுத்தவும்' அழைப்புகளை உடனே துண்டித்து `sancharsaathi.gov.in/sfc`-ல் புகாரளிக்கவும்.",
+          "`tafcop.sancharsaathi.gov.in`-ல் உங்கள் ஆதாரில் உள்ள SIM-களைச் சரிபார்க்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "DoT Sanchar Saathi & TRAI Citizen Advisory",
+        "source_url": "https://sancharsaathi.gov.in/",
+        "verified_date": "2026-12-15",
+        "data_type": "official_advisory_pattern"
+      }
+    },
+    {
+      "id": "in-pig-butchering-018",
+      "category": "global_and_telecom_fraud",
+      "channel": "Global · 'Pig Butchering' Investment",
+      "difficulty": "intermediate",
+      "target_audience": "citizen",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "title": {
+        "en": "Global 'Pig Butchering' (Friendship/Romance to Fake Investment) Scam",
+        "ta": "உலகளாவிய 'Pig Butchering' (நட்பு வளர்த்து போலி முதலீட்டில் சிக்கவைக்கும்) மோசடி"
+      },
+      "summary": {
+        "en": "An online friend you've chatted with kindly for 3 weeks introduces their 'uncle's insider gold/crypto trading app'—letting you withdraw ₹3,000 profit first before trapping ₹5 lakh.",
+        "ta": "3 வாரமாக அன்பாகப் பேசிய இணைய நண்பர், 'என் மாமா சொல்லும் தங்கம்/கிரிப்டோ செயலியில் முதலீடு செய்யுங்கள்' என முதலில் ₹3,000 லாபம் காட்டி ₹5 லட்சத்தைத் திருடும் உலகளாவிய மோசடி."
+      },
+      "psychology_triggers": {
+        "en": [
+          "Weeks of Emotional Grooming",
+          "Small Early Withdrawal Proof",
+          "Secret Insider App"
+        ],
+        "ta": [
+          "வாரக்கணக்கில் நட்பு வளர்த்தல்",
+          "முதல் சிறு லாப ஆதாரம்",
+          "ரகசிய செயலி ஆசை"
+        ]
+      },
+      "red_flags": {
+        "en": [
+          "A stranger from a wrong-number text, dating app, or social DM quickly becoming a daily close friend.",
+          "Steering conversations toward 'insider' crypto, forex, or gold trading apps not on official app stores.",
+          "Allowing a small ₹2,000 withdrawal early on, then blocking ₹2+ lakh withdrawals."
+        ],
+        "ta": [
+          "தவறான எண் அல்லது இன்ஸ்டா/டேட்டிங் செயலி மூலம் அறிமுகமாகி விரைவில் நெருங்குவது.",
+          "ரகசிய கிரிப்டோ, தங்கம் அல்லது ஃபாரெக்ஸ் செயலியில் முதலீடு செய்யத் தூண்டுவது."
+        ]
+      },
+      "legal_mapping": {
+        "en": "IT Act 2000: Sec 66D · BNS 2023: Sec 318 · SEBI / FIU-IND Unregulated Entity Warnings",
+        "ta": "IT சட்டம் 2000: பிரிவு 66D · BNS 2023: பிரிவு 318"
+      },
+      "official_action_steps": {
+        "en": [
+          "Never invest via links or APK apps shared by someone you only met online.",
+          "Verify every broker/platform on SEBI (`sebi.gov.in`) before transferring any rupee; report losses to `1930`."
+        ],
+        "ta": [
+          "ஆன்லைனில் அறிமுகமானவர்கள் அனுப்பும் செயலிகளில் ஒருபோதும் முதலீடு செய்யாதீர்கள்.",
+          "`sebi.gov.in`-ல் சரிபார்த்து, இழப்பு ஏற்பட்டால் `1930`-ல் புகாரளிக்கவும்."
+        ]
+      },
+      "provenance": {
+        "source_authority": "FBI 2024 IC3 Report ($5.8B Investment Fraud) & TRM Labs",
+        "source_url": "https://www.trmlabs.com/resources/blog/a-record-breaking-year-for-cybercrime-key-findings-from-the-fbis-2024-ic3-report",
+        "verified_date": "2026-12-15",
+        "data_type": "official_advisory_pattern"
+      }
+    }
+  ]
+}

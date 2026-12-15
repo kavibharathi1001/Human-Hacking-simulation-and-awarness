@@ -1,0 +1,11 @@
+{
+  "name": "Human Hacking Simulator — Civic Cyber Awareness",
+  "short_name": "CyberSim",
+  "description": "GIGW 3.0 & DPDP Act 2023 compliant bilingual (English/Tamil) cybercrime awareness simulator.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "lang": "en-IN",
+  "orientation": "portrait-primary"
+}

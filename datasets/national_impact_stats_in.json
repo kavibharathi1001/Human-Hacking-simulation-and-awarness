@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-13",
+  "national_metrics": [
+    {
+      "id": "ncrp-2021-2025",
+      "complaints_reported": 6589201,
+      "amount_reported_crore_inr": 55050,
+      "amount_lien_marked_crore_inr": 8189,
+      "firs_registered": 195760,
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287039"
+    },
+    {
+      "id": "cfcfrms-till-jun-2026",
+      "amount_saved_crore_inr": 11158,
+      "complaints_count": 3280000,
+      "apps_blocked": 3718,
+      "sims_blocked": 1575000,
+      "imeis_blocked": 577000,
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297626"
+    },
+    {
+      "id": "tn-ccw-2024",
+      "amount_frozen_crore_inr": 771.98,
+      "amount_returned_crore_inr": 83.34,
+      "arrests": 838,
+      "cyber_arangam_programs": 7706,
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/over-770-crore-lost-to-cyber-fraud-frozen-in-2024-tns-cyber-crime-wing/article69093003.ece"
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "schema_version": "1.1.0",
+  "last_verified": "2026-12-13",
+  "documentaries": [
+    {
+      "id": "doc-oswal-2024",
+      "episode_tag": {
+        "en": "Ep 01 · Ludhiana (Aug 2024)",
+        "ta": "பகுதி 01 · லூதியானா (ஆகஸ்ட் 2024)"
+      },
+      "impact_badge": {
+        "en": "₹7 Crore Duped · ₹5.25 Crore Recovered",
+        "ta": "₹7 கோடி மோசடி · ₹5.25 கோடி மீட்பு"
+      },
+      "related_scenario_id": "in-digital-arrest-001",
+      "title": {
+        "en": "The ₹7 Crore Fake Supreme Court: Inside the Vardhman 'Digital Arrest'",
+        "ta": "₹7 கோடி போலி உச்ச நீதிமன்றம்: வர்த்மான் 'டிஜிட்டல் அரெஸ்ட்' வழக்கு"
+      },
+      "hook": {
+        "en": "How cybercriminals staged a fake CBI investigation and a virtual Supreme Court hearing on Skype to keep an 82-year-old industrialist isolated for 48 hours.",
+        "ta": "போலி CBI அதிகாரிகள் மற்றும் Skype-ல் போலி உச்ச நீதிமன்ற விசாரணையை நடத்தி 82 வயது தொழிலதிபரை 48 மணி நேரம் ஏமாற்றிய உண்மைச் சம்பவம்."
+      },
+      "plain_explain": {
+        "en": "Imagine someone calls saying a parcel with drugs or fake passports was found in your name. Then they switch to a video call wearing police uniforms in a fake station room, show a fake court order, and say: 'Do not tell your family, stay on camera, and transfer your money to an RBI checking account—we will return it after verification.' Real police NEVER arrest anyone on WhatsApp or Skype, and NEVER ask for money to prove you are innocent.",
+        "ta": "உங்கள் பெயரில் சட்டவிரோத பார்சல் வந்துள்ளதாகப் பயமுறுத்தி, காவல்துறை சீருடையில் வீடியோ அழைப்பு செய்து, 'வீட்டில் யாரிடமும் சொல்லாதீர்கள், கேமரா முன் இருங்கள், உங்கள் பணத்தை அரசு சரிபார்ப்புக் கணக்கிற்கு அனுப்புங்கள்—சரிபார்த்த பின் திருப்பித் தருவோம்' என ஏமாற்றுவார்கள். இந்தியாவில் காவல்துறையோ நீதிமன்றமோ ஒருபோதும் வீடியோ அழைப்பில் கைது செய்வதில்லை, பணமும் கேட்பதில்லை."
+      },
+      "who_is_targeted": {
+        "en": "Senior citizens, retirees, business owners, and students living away from family who fear police trouble or social shame.",
+        "ta": "மூத்த குடிமக்கள், ஓய்வூதியதாரர்கள், தொழிலதிபர்கள் மற்றும் குடும்பத்தை விட்டுத் தனியாக இருக்கும் மாணவர்கள்."
+      },
+      "family_rule": {
+        "en": "The moment a caller says 'Do not tell your family' or 'Stay on video call', hang up immediately and call a family member or 1930.",
+        "ta": "'குடும்பத்தாரிடம் சொல்லாதே' அல்லது 'வீடியோ அழைப்பைத் துண்டிக்காதே' என்று சொன்னால் உடனே அழைப்பைத் துண்டித்து வீட்டில் சொல்லுங்கள்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The Fear Hook (Aug 28, 2024)",
+            "detail": "Impostors posing as CBI officers contacted Vardhman Group Chairman S.P. Oswal, claiming his Aadhaar was misused in a fake passport and money-laundering case."
+          },
+          {
+            "step": "Act 2 · The Staged Courtroom",
+            "detail": "Scammers conducted video calls in police uniforms with a CBI backdrop, sent forged WhatsApp 'arrest warrants', and staged a fake Skype Supreme Court hearing impersonating the Chief Justice of India."
+          },
+          {
+            "step": "Act 3 · The Secrecy Trap & Transfer",
+            "detail": "Under relentless threat of arrest and strict secrecy orders, he transferred ₹7 crore into multiple mule bank accounts disguised as a 'secret supervision account'."
+          },
+          {
+            "step": "Act 4 · Breaking Silence & Recovery",
+            "detail": "The spell broke the moment he spoke to a senior manager in his office. An FIR with Ludhiana Police led to arrests across Assam & West Bengal and recovery of ₹5.25 crore."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · பயம் ஏற்படுத்தும் பொறி (ஆகஸ்ட் 28, 2024)",
+            "detail": "CBI அதிகாரிகள் போல் பேசிய மோசடியாளர்கள், எஸ்.பி. ஓஸ்வாலின் ஆதார் எண் பணமோசடி வழக்கில் சிக்கியுள்ளதாகக் கூறினர்."
+          },
+          {
+            "step": "கட்டம் 2 · போலி உச்ச நீதிமன்றம்",
+            "detail": "காவல்துறை சீருடையில் வீடியோ அழைப்பு நடத்தி, போலி 'கைது வாரண்ட்' அனுப்பி, Skype-ல் போலி உச்ச நீதிமன்ற விசாரணையையும் அரங்கேற்றினர்."
+          },
+          {
+            "step": "கட்டம் 3 · ரகசிய மிரட்டலும் பண மாற்றமும்",
+            "detail": "யாரிடமும் பேசக் கூடாது என மிரட்டி ₹7 கோடியை 'மேற்பார்வைக் கணக்கு' எனக் கூறி பல வங்கிக் கணக்குகளுக்கு மாற்ற வைத்தனர்."
+          },
+          {
+            "step": "கட்டம் 4 · உண்மை வெளிச்சமும் மீட்பும்",
+            "detail": "அலுவலக மேலாளரிடம் பேசிய பிறகே மோசடி எனத் தெரிந்து, லூதியானா காவல்துறை ₹5.25 கோடியை மீட்டது."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Authority + Isolation Tunnel Vision: Fake police props, real-sounding legal sections, and strict orders not to consult anyone create panic that shuts down logical checking. Talking to ONE trusted person breaks the illusion.",
+        "ta": "அதிகாரப் பயம் + தனிமைப்படுத்தல்: போலி சீருடை மற்றும் தனிமைப்படுத்தல் மூலம் சிந்திக்க விடாமல் செய்கிறார்கள். நம்பிக்கையான ஒருவரிடம் பேசினாலே இந்தப் பொறி உடைந்துவிடும்."
+      },
+      "outcome": {
+        "en": "Ludhiana Police busted the inter-state gang and recovered ₹5.25 crore. MHA I4C blocked over 1,700 Skype IDs and 59,000 WhatsApp accounts used in digital arrest frauds.",
+        "ta": "லூதியானா காவல்துறை ₹5.25 கோடியை மீட்டது. MHA I4C 1,700+ Skype ID-கள் மற்றும் 59,000 வாட்ஸ்அப் கணக்குகளை முடக்கியது."
+      },
+      "lesson": {
+        "en": "There is NO 'Digital Arrest' under Indian law. Hang up, talk to family, and dial 1930.",
+        "ta": "இந்தியச் சட்டத்தில் 'டிஜிட்டல் அரெஸ்ட்' என்பதே இல்லை. அழைப்பைத் துண்டித்து 1930-க்குப் புகார் அளியுங்கள்."
+      },
+      "provenance": {
+        "source_authority": "NDTV / CyberPeace / MHA PIB PRID 2082761",
+        "source_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2082761",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-apk-2026",
+      "episode_tag": {
+        "en": "Ep 02 · 8 States (Dec 2026)",
+        "ta": "பகுதி 02 · 8 மாநிலங்கள் (டிசம்பர் 2026)"
+      },
+      "impact_badge": {
+        "en": "26,268 Complaints · ₹133 Crore Lost",
+        "ta": "26,268 புகார்கள் · ₹133 கோடி இழப்பு"
+      },
+      "related_scenario_id": "in-apk-voice-004",
+      "title": {
+        "en": "The ₹133 Crore Fake Government-App APK Syndicate",
+        "ta": "₹133 கோடி போலி அரசு செயலி (APK) மோசடிக் கும்பல்"
+      },
+      "hook": {
+        "en": "How a multi-tiered cyber syndicate disguised Android malware as government schemes and utility apps—until MHA I4C and 8 state police forces raided 38 locations.",
+        "ta": "அரசுத் திட்டம் மற்றும் மின்சாரக் கட்டண செயலி போல் போலி Android APK கோப்புகளை அனுப்பி வங்கிப் பணத்தைத் திருடிய கும்பலை 8 மாநில காவல்துறை முறியடித்த கதை."
+      },
+      "plain_explain": {
+        "en": "On Android phones, normal safe apps come from Google Play Store. Scammers send a file ending in `.apk` directly on WhatsApp (for example: `PM_Kisan_Update.apk`, `RTO_Challan.apk`, or `Wedding_Card.apk`). The moment you tap and install it, that hidden app quietly reads every bank SMS OTP on your phone and steals your money while you sleep.",
+        "ta": "பாதுகாப்பான செயலிகள் Google Play Store வழியாக மட்டுமே வர வேண்டும். ஆனால் மோசடியாளர்கள் வாட்ஸ்அப்பில் `.apk` என முடியும் கோப்புகளை (உதாரணம்: அரசு மானியம், போக்குவரத்து அபராதம், திருமண அழைப்பிதழ்) அனுப்புவார்கள். அதை நிறுவினால், உங்கள் வங்கி SMS OTP-களை ரகசியமாகப் படித்துப் பணத்தைத் திருடிவிடும்."
+      },
+      "who_is_targeted": {
+        "en": "Android smartphone users expecting government subsidies, ration/PM-KISAN updates, wedding invites, or courier/bank updates.",
+        "ta": "அரசு மானியம், ரேஷன்/PM-KISAN உதவி, திருமண அழைப்பிதழ் அல்லது வங்கிப் புதுப்பிப்பு எதிர்பார்க்கும் Android பயனர்கள்."
+      },
+      "family_rule": {
+        "en": "NEVER tap or install any file ending in `.apk` sent on WhatsApp, Telegram, or SMS—even if it comes from a friend's hacked account.",
+        "ta": "வாட்ஸ்அப் அல்லது SMS-ல் வரும் `.apk` கோப்பைத் தெரிந்தவர் அனுப்பினாலும் ஒருபோதும் நிறுவாதீர்கள்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The Disguised File",
+            "detail": "Fraudsters sent Android `.apk` files over WhatsApp disguised as government welfare apps, RTO e-Challans, or bank KYC updates."
+          },
+          {
+            "step": "Act 2 · Silent SMS & OTP Theft",
+            "detail": "Once installed outside Play Store, the malware requested SMS permissions and forwarded bank OTPs directly to criminal servers."
+          },
+          {
+            "step": "Act 3 · Industrial Scale",
+            "detail": "In 2026 alone, NCRP recorded 26,268 APK-related complaints with citizens losing roughly ₹133 crore."
+          },
+          {
+            "step": "Act 4 · Synchronized 8-State Raids",
+            "detail": "From Dec 1–3, 2026, MHA's I4C and police across 8 states raided 38 locations and arrested 49 syndicate members."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · போலி APK கோப்பு",
+            "detail": "அரசுத் திட்டம் அல்லது அபராதம் போல் வாட்ஸ்அப்பில் `.apk` கோப்புகளை அனுப்பினர்."
+          },
+          {
+            "step": "கட்டம் 2 · ரகசிய OTP திருட்டு",
+            "detail": "Play Store-க்கு வெளியே நிறுவப்பட்டவுடன், வங்கி SMS OTP-களை ரகசியமாகத் திருடியது."
+          },
+          {
+            "step": "கட்டம் 3 · பெரும் இழப்பு",
+            "detail": "2026-ல் மட்டும் NCRP தளத்தில் 26,268 புகார்கள் பதிவாகி ₹133 கோடி இழப்பு ஏற்பட்டது."
+          },
+          {
+            "step": "கட்டம் 4 · 8 மாநில அதிரடி",
+            "detail": "டிசம்பர் 1–3, 2026-ல் MHA I4C மற்றும் 8 மாநில காவல்துறை 38 இடங்களில் சோதனை நடத்தி 49 பேரைக் கைது செய்தன."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Civic Trust Hijacking: Citizens expect helpful digital government schemes and fear missing deadlines. Scammers exploit that urgency to make people bypass Play Store security.",
+        "ta": "அரசு சேவை நம்பிக்கையையும் காலக்கெடு பயத்தையும் பயன்படுத்தி Play Store பாதுகாப்பைத் தாண்டி `.apk` கோப்பை நிறுவ வைக்கிறார்கள்."
+      },
+      "outcome": {
+        "en": "49 syndicate members—including app developers, infrastructure suppliers, and mule handlers—were arrested across 8 states (PIB Delhi, Dec 10, 2026).",
+        "ta": "செயலி உருவாக்குநர்கள் மற்றும் பணக் கணக்கு முகவர்கள் உட்பட 49 பேர் கைது செய்யப்பட்டனர் (PIB டெல்லி, டிசம்பர் 10, 2026)."
+      },
+      "lesson": {
+        "en": "Install apps ONLY from Google Play Store / Apple App Store or official `.gov.in` portals—never from `.apk` files in chat.",
+        "ta": "Google Play Store அல்லது அதிகாரப்பூர்வ `.gov.in` தளம் வழியாக மட்டுமே செயலிகளைப் பெறுங்கள்."
+      },
+      "provenance": {
+        "source_authority": "PIB Delhi (PRID 2347847, Dec 10, 2026) & The Hindu",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347847",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-certin-bec-2026",
+      "episode_tag": {
+        "en": "Ep 03 · Enterprise & SOC (Aug 2026)",
+        "ta": "பகுதி 03 · நிறுவனங்கள் & SOC (ஆகஸ்ட் 2026)"
+      },
+      "impact_badge": {
+        "en": "CERT-In Advisory CIAD-2026-0037",
+        "ta": "CERT-In எச்சரிக்கை CIAD-2026-0037"
+      },
+      "related_scenario_id": "pro-oauth-device-006",
+      "title": {
+        "en": "MFA Bypass Without Stealing Passwords: OAuth Device-Code Phishing & BEC",
+        "ta": "கடவுச்சொல் திருடாமலேயே MFA உடைப்பு: OAuth Device-Code & BEC தாக்குதல்"
+      },
+      "hook": {
+        "en": "How advanced threat actors hijack trusted supplier mailboxes, lure employees into authorizing legitimate Microsoft OAuth device-code pages, and execute high-value BEC.",
+        "ta": "நம்பகமான சப்ளையர் மின்னஞ்சலைக் கைப்பற்றி, ஊழியர்களை உண்மையான Microsoft OAuth Device-Code பக்கத்தில் அங்கீகாரம் கொடுக்க வைத்து நிறுவனக் கணக்கைத் திருடும் தாக்குதல்."
+      },
+      "plain_explain": {
+        "en": "Usually, hackers trick you with a fake website to steal your password. In this newer attack, they send a PDF or QR code from a real supplier's hacked email. When you scan it, your browser opens the REAL Microsoft login page and asks for an 8-letter code (like `G7K9-M2P4`). Because the website is real, employees trust it—but entering that code actually logs the hacker's computer into your company email, bypassing your password and MFA completely!",
+        "ta": "வழக்கமாக போலி இணையதளம் மூலம் கடவுச்சொல்லைத் திருடுவார்கள். ஆனால் இந்த நவீனத் தாக்குதலில், உண்மையான Microsoft பக்கத்திலேயே 8-எழுத்து குறியீட்டை (Device Code) உள்ளிடச் சொல்வார்கள். தளம் உண்மையானது என்பதால் ஊழியர்கள் நம்பிவிடுகிறார்கள்—ஆனால் அந்தக் குறியீட்டை உள்ளிட்டால் ஹேக்கரின் கணினி உங்கள் அலுவலக மின்னஞ்சலில் MFA இன்றி நுழைந்துவிடும்!"
+      },
+      "who_is_targeted": {
+        "en": "Finance teams, procurement officers, IT/SOC staff, and exporters handling vendor invoices and Microsoft 365 / cloud accounts.",
+        "ta": "நிறுவன நிதிப் பிரிவினர், சப்ளையர் கணக்காளர்கள், IT/SOC ஊழியர்கள் மற்றும் ஏற்றுமதி நிறுவனங்கள்."
+      },
+      "family_rule": {
+        "en": "Never type a login code sent via email/PDF/QR, and always call a vendor on their old saved phone number before changing bank account details.",
+        "ta": "மின்னஞ்சல்/QR மூலம் வரும் Device Code-ஐ உள்ளிடாதீர்கள்; வங்கி விவர மாற்றத்தைச் சேமித்த பழைய எண்ணில் அழைத்து உறுதிசெய்யுங்கள்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · Trusted Supplier Compromise",
+            "detail": "Attackers compromise a real vendor mailbox and reply inside an active invoice thread with a PDF or QR code."
+          },
+          {
+            "step": "Act 2 · Legitimate Sign-In Trap",
+            "detail": "The employee is sent to the real `microsoftonline.com/deviceauth` workflow and enters an attacker-generated code."
+          },
+          {
+            "step": "Act 3 · Session Token Replay & BEC",
+            "detail": "With valid OAuth refresh tokens, attackers bypass MFA, monitor finance emails, and swap beneficiary bank accounts."
+          },
+          {
+            "step": "Act 4 · CERT-In Defense Blueprint",
+            "detail": "CERT-In Advisory CIAD-2026-0037 (Aug 7, 2026) urges disabling unused device-code flows and enforcing FIDO2 passkeys."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · சப்ளையர் மின்னஞ்சல் கைப்பற்றல்",
+            "detail": "உண்மையான சப்ளையர் கணக்கைக் கைப்பற்றி, நடப்பில் உள்ள உரையாடலில் PDF/QR அனுப்புகிறார்கள்."
+          },
+          {
+            "step": "கட்டம் 2 · உண்மையான உள்நுழைவுப் பொறி",
+            "detail": "பயனர் உண்மையான Microsoft பக்கத்திலேயே Device-Code-ஐ உள்ளிடுவதால் ஹேக்கருக்கு அனுமதி கிடைக்கிறது."
+          },
+          {
+            "step": "கட்டம் 3 · MFA கடந்து BEC மோசடி",
+            "detail": "திருடப்பட்ட OAuth Token மூலம் MFA-வைத் தாண்டி வங்கி விவரங்களை மாற்றுகிறார்கள்."
+          },
+          {
+            "step": "கட்டம் 4 · CERT-In பாதுகாப்பு வழிகாட்டி",
+            "detail": "Device-Code முறையைக் கட்டுப்படுத்தி FIDO2 MFA பயன்படுத்த CERT-In CIAD-2026-0037 அறிவுறுத்துகிறது."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Legitimate-Domain Blindness: Staff check the URL bar and see the real `microsoft.com` domain—so standard 'check the URL' training fails unless staff know never to accept uninitiated device-code prompts.",
+        "ta": "உண்மையான URL மயக்கம்: URL சரியாக இருப்பதால் ஊழியர்கள் நம்பிவிடுகிறார்கள். தாமாகத் தொடங்காத Device-Code கோரிக்கையை நிராகரிப்பதே பாதுகாப்பு."
+      },
+      "outcome": {
+        "en": "Indian enterprises now enforce Conditional Access blocking device-code flows, FIDO2 hardware keys, and out-of-band phone verification for all bank changes.",
+        "ta": "இந்திய நிறுவனங்கள் இப்போது Device-Code தடுப்பு, FIDO2 Passkey மற்றும் தொலைபேசி உறுதிப்படுத்தலைக் கட்டாயமாக்குகின்றன."
+      },
+      "lesson": {
+        "en": "Never authorize an OAuth device code you didn't start yourself, and always phone-verify vendor bank changes.",
+        "ta": "நீங்கள் தொடங்காத OAuth Device Code-ஐ அங்கீகரிக்காதீர்கள்; வங்கி மாற்றத்தைத் தொலைபேசியில் உறுதிசெய்யுங்கள்."
+      },
+      "provenance": {
+        "source_authority": "CERT-In Advisory CIAD-2026-0037 (Aug 7, 2026)",
+        "source_url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0037",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-task-2025",
+      "episode_tag": {
+        "en": "Ep 04 · All-India NCRP Pattern",
+        "ta": "பகுதி 04 · அகில இந்திய NCRP போக்கு"
+      },
+      "impact_badge": {
+        "en": "#1 Reported Category on NCRP (I4C)",
+        "ta": "NCRP-ல் அதிகம் பதிவான மோசடி (I4C)"
+      },
+      "related_scenario_id": "in-task-scam-003",
+      "title": {
+        "en": "The 'Like & Earn' Trap: Inside Telegram Part-Time Task Scams",
+        "ta": "'லைக் செய்து சம்பாதியுங்கள்' பொறி: டெலிகிராம் பகுதிநேர வேலை மோசடி"
+      },
+      "hook": {
+        "en": "Why scammers actually pay victims ₹100–₹500 first—and how 'commitment bias' turns students and homemakers into 'VIP prepaid task' victims.",
+        "ta": "முதலில் ₹100–₹500 உண்மையாகவே அனுப்பி நம்பிக்கை ஏற்படுத்தி, பின்னர் 'VIP டாஸ்க்' என்ற பெயரில் லட்சக்கணக்கில் ஏமாற்றும் டெலிகிராம் மோசடி."
+      },
+      "plain_explain": {
+        "en": "You get a WhatsApp message offering ₹1,500/day to like YouTube videos or rate hotels from home. To prove they are real, they ACTUALLY send ₹150 to your bank! Once you trust them, they add you to a Telegram group where fake members post screenshots of huge profits—and ask you to deposit ₹2,000, then ₹10,000, then ₹50,000 for 'VIP tasks'. You see fake profit numbers on a website, but they never let you withdraw.",
+        "ta": "வீட்டிலிருந்தே YouTube வீடியோவுக்கு லைக் போட்டால் தினமும் ₹1,500 கிடைக்கும் என செய்தி வரும். நம்பிக்கை வர முதலில் ₹150 உண்மையாகவே அனுப்புவார்கள்! பிறகு டெலிகிராம் குழுவில் சேர்த்து, 'VIP வேலைக்கு' ₹2,000, ₹10,000, ₹50,000 என டெபாசிட் செய்யச் சொல்வார்கள். திரையில் லாபம் தெரிந்தாலும் அந்தப் பணத்தை ஒருபோதும் எடுக்க முடியாது."
+      },
+      "who_is_targeted": {
+        "en": "College students, job seekers, homemakers, and anyone looking for flexible part-time income on Telegram or WhatsApp.",
+        "ta": "கல்லூரி மாணவர்கள், வேலை தேடுவோர், இல்லத்தரசிகள் மற்றும் பகுதிநேர வருமானம் தேடுவோர்."
+      },
+      "family_rule": {
+        "en": "A real job PAYS you a salary—it NEVER asks you to deposit money first to unlock tasks or withdraw your own earnings.",
+        "ta": "உண்மையான வேலை உங்களுக்குச் சம்பளம் தரும்—வேலை செய்யவோ பணம் எடுக்கவோ ஒருபோதும் முன்பணம் கேட்காது."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The Unsolicited Offer",
+            "detail": "An HR-style message on WhatsApp/Telegram promises ₹500–₹5,000/day for liking YouTube videos or rating hotels."
+          },
+          {
+            "step": "Act 2 · The Real Bait Payout",
+            "detail": "After 3 trial likes, ₹100–₹200 arrives in the victim's UPI account—creating false proof that 'it really pays'."
+          },
+          {
+            "step": "Act 3 · The VIP Prepaid Switch",
+            "detail": "The victim is moved to a Telegram group filled with bot accomplices and told to deposit ₹2,000–₹50,000 for bigger commissions."
+          },
+          {
+            "step": "Act 4 · The Frozen Dashboard",
+            "detail": "Fake wallet numbers rise on screen, but withdrawals are blocked behind endless 'tax' or 'credit score' fees."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · வேலை அழைப்பு",
+            "detail": "YouTube வீடியோக்களுக்கு லைக் போட தினமும் ₹500–₹5,000 சம்பாதிக்கலாம் என செய்தி வரும்."
+          },
+          {
+            "step": "கட்டம் 2 · உண்மையான சிறு பணம்",
+            "detail": "முதல் 3 வேலைகளை முடித்தவுடன் ₹100–₹200 உண்மையிலேயே UPI-ல் வரும்."
+          },
+          {
+            "step": "கட்டம் 3 · VIP டெபாசிட் மாற்றம்",
+            "detail": "அதிக லாபத்திற்கு ₹2,000–₹50,000 'VIP டெபாசிட்' கட்டச் சொல்வார்கள்."
+          },
+          {
+            "step": "கட்டம் 4 · எடுக்க முடியாத பணம்",
+            "detail": "பணம் எடுக்க 'வரி' என மீண்டும் மீண்டும் பணம் கேட்பார்கள்."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Reciprocity + Sunk-Cost Fallacy: Receiving real ₹150 first lowers skepticism; fear of losing already-deposited money traps victims into paying more.",
+        "ta": "முதலில் ₹150 கிடைத்ததால் சந்தேகம் மறைகிறது; ஏற்கனவே கட்டிய பணத்தை மீட்க இன்னும் கட்டத் தூண்டுகிறார்கள்."
+      },
+      "outcome": {
+        "en": "I4C identifies part-time task scams as one of India's highest-volume fraud categories and warns citizens never to pay upfront fees for online tasks.",
+        "ta": "பகுதிநேர வேலை மோசடி இந்தியாவில் அதிகம் பதிவாகும் மோசடிகளில் ஒன்றாகும் என I4C எச்சரிக்கிறது."
+      },
+      "lesson": {
+        "en": "Keep the ₹150 bait if you already got it, block the group immediately, and never deposit a single rupee.",
+        "ta": "ஒருபோதும் வேலைக்காக முன்பணம் கட்டாதீர்கள்; உடனே அந்தக் குழுவை விட்டு வெளியேறுங்கள்."
+      },
+      "provenance": {
+        "source_authority": "MHA I4C Job Fraud Advisories & Cybercrime.gov.in",
+        "source_url": "https://cybercrime.gov.in",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-upi-2025",
+      "episode_tag": {
+        "en": "Ep 05 · Nationwide UPI Shift",
+        "ta": "பகுதி 05 · நாடு தழுவிய UPI மாற்றம்"
+      },
+      "impact_badge": {
+        "en": "P2P Collect Requests Discontinued (NPCI)",
+        "ta": "தனிநபர் Collect Request நிறுத்தம் (NPCI)"
+      },
+      "related_scenario_id": "in-upi-collect-002",
+      "title": {
+        "en": "How 'Receive Money' UPI Collect Scams Forced a National Policy Shift",
+        "ta": "'பணம் பெற PIN உள்ளிடுங்கள்' மோசடியும் NPCI-யின் தேசிய விதி மாற்றமும்"
+      },
+      "hook": {
+        "en": "Why thousands of marketplace sellers lost money approving 'buyer payment' popups—and how NPCI's P2P Collect Request ban changes how you spot the scam today.",
+        "ta": "பொருள் விற்பனையாளர்களை ஏமாற்றிய UPI Collect Request மோசடியும், அதைத் தடுக்க NPCI கொண்டு வந்த புதிய விதியும்."
+      },
+      "plain_explain": {
+        "en": "Remember one golden rule of UPI: entering your UPI PIN ALWAYS sends money OUT of your bank account—it NEVER brings money IN! Scammers pretending to buy your old sofa or bike on OLX/Facebook send a payment request with fake text like 'Click Pay to RECEIVE ₹12,500'. The moment you enter your PIN, ₹12,500 leaves YOUR account instead.",
+        "ta": "UPI-யின் ஒரே தங்க விதி: உங்கள் UPI PIN-ஐ உள்ளிட்டால் பணம் உங்கள் கணக்கிலிருந்து வெளியே மட்டுமே போகும்—ஒருபோதும் உள்ளே வராது! OLX-ல் பொருள் வாங்குவது போல் நடித்து 'பணம் பெற PIN உள்ளிடுங்கள்' எனக் கேட்டால், அது உங்கள் பணத்தைத் திருடும் மோசடி."
+      },
+      "who_is_targeted": {
+        "en": "Anyone selling second-hand items (furniture, bikes, phones) on OLX/Facebook Marketplace, or small shopkeepers accepting online orders.",
+        "ta": "OLX/Facebook-ல் பழைய பொருட்களை விற்பவர்கள் மற்றும் ஆன்லைன் ஆர்டர் எடுக்கும் சிறு வணிகர்கள்."
+      },
+      "family_rule": {
+        "en": "Receiving money on UPI requires ZERO action from you—no PIN, no QR scan, and no 'Accept/Pay' tap.",
+        "ta": "UPI-ல் பணம் பெற எந்த PIN-ம் உள்ளிட வேண்டாம், எந்த QR கோடையும் ஸ்கேன் செய்ய வேண்டாம்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The Eager Buyer",
+            "detail": "Fraudsters targeted citizens selling items online—agreeing immediately without bargaining."
+          },
+          {
+            "step": "Act 2 · The Reversed Popup",
+            "detail": "Scammers sent a UPI Collect Request with remarks like 'CREDIT ₹12,500 TO SELLER' and rushed victims with a 30-second countdown."
+          },
+          {
+            "step": "Act 3 · The Policy Counter-Strike",
+            "detail": "NPCI directed banks and UPI apps to discontinue person-to-person (P2P) Collect Requests effective Oct 1, 2025 (reaffirmed Sept 18, 2026)."
+          },
+          {
+            "step": "Act 4 · Today's Evolved Trick",
+            "detail": "Scammers now use fake merchant handles or 'Jump Deposit' small-credit tricks instead."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · அவசர வாங்குபவர்",
+            "detail": "ஆன்லைனில் பொருட்களை விற்பவர்களை அணுகி பேரம் பேசாமல் வாங்குவதாக நம்பிக்கை ஏற்படுத்தினர்."
+          },
+          {
+            "step": "கட்டம் 2 · தலைகீழ் UPI கோரிக்கை",
+            "detail": "'விற்பனையாளருக்கு வரவு' என்ற போலி குறிப்புடன் Collect Request அனுப்பி 30 விநாடிக்குள் PIN உள்ளிட வைத்தனர்."
+          },
+          {
+            "step": "கட்டம் 3 · NPCI-யின் அதிரடி விதி",
+            "detail": "அக்டோபர் 1, 2025 முதல் தனிநபர் (P2P) UPI Collect Request வசதியை NPCI நிறுத்தியது."
+          },
+          {
+            "step": "கட்டம் 4 · இன்றைய எச்சரிக்கை",
+            "detail": "இப்போது போலி வணிகர் கணக்குகள் அல்லது Jump Deposit மூலம் ஏமாற்ற முயல்கிறார்கள்."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Muscle-Memory Hijacking: Under a fake 30-second countdown, daily UPI habit overrides reading the word 'PAY' on the button.",
+        "ta": "30 விநாடி அவசரத்தில் 'Pay' என்ற வார்த்தையைக் கவனிக்காமல் PIN உள்ளிடும் பழக்கம் பயன்படுத்தப்படுகிறது."
+      },
+      "outcome": {
+        "en": "NPCI eliminated P2P Collect Requests nationwide, making any individual asking you to approve a collect request 100% fraudulent.",
+        "ta": "NPCI தனிநபர் Collect Request வசதியை நீக்கியதால், தனிநபர் அனுப்பும் கோரிக்கை 100% மோசடியே."
+      },
+      "lesson": {
+        "en": "UPI PIN = Money Leaves Your Account. Never enter a UPI PIN or scan a QR code to receive money.",
+        "ta": "பணம் பெற ஒருபோதும் UPI PIN உள்ளிட வேண்டாம்."
+      },
+      "provenance": {
+        "source_authority": "NPCI Fraud Awareness & UPI Consolidated Circular v1.0",
+        "source_url": "https://www.npci.org.in/fraud-awareness",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-jump-deposit-2026",
+      "episode_tag": {
+        "en": "Ep 06 · DoT Sanchar Saathi Alert",
+        "ta": "பகுதி 06 · Sanchar Saathi எச்சரிக்கை"
+      },
+      "impact_badge": {
+        "en": "Jump Deposit & Fake Balance Trap",
+        "ta": "Jump Deposit & போலி வரவுப் பொறி"
+      },
+      "related_scenario_id": "in-qr-jumpdeposit-008",
+      "title": {
+        "en": "The ₹5,000 'Wrong Transfer' Trick: Inside Jump Deposit UPI Fraud",
+        "ta": "₹5,000 'தவறான பணம்' நாடகம்: Jump Deposit UPI மோசடி"
+      },
+      "hook": {
+        "en": "Why checking your UPI balance right after receiving ₹5,000 can unexpectedly authorize a ₹19,999 withdrawal—and how to spot the trap in 5 seconds.",
+        "ta": "உங்கள் கணக்கில் ₹5,000 வந்ததாகக் காட்டி, உடனே Balance பார்க்கச் சொல்லி ₹19,999-ஐத் திருடும் புதிய Jump Deposit மோசடி."
+      },
+      "plain_explain": {
+        "en": "First, a scammer sends a small real amount (like ₹5,000) or a fake SMS saying ₹5,000 was credited by mistake. They call politely and say: 'Please check your UPI balance right now to confirm if it came!' While you open your UPI app to check your balance, they simultaneously fire a ₹19,999 collect request. If you blindly type your UPI PIN thinking you are only checking your balance, you actually approve sending ₹19,999 to the scammer!",
+        "ta": "முதலில் உங்கள் வங்கிக்கு ₹5,000 தவறுதலாக அனுப்பிவிட்டதாகப் போன் செய்வார்கள். 'பணம் வந்ததா என உங்கள் UPI Balance-ஐச் சரிபாருங்கள்' எனக் கேட்பார்கள். நீங்கள் Balance பார்க்க UPI செயலியைத் திறக்கும் அதே நொடியில், அவர்கள் ₹19,999-க்கான பணம் கேட்கும் கோரிக்கையை (Collect Request) அனுப்புவார்கள். Balance பார்க்கிறோம் என நினைத்து அவசரத்தில் UPI PIN உள்ளிட்டால், ₹19,999 உங்கள் கணக்கிலிருந்து போய்விடும்!"
+      },
+      "who_is_targeted": {
+        "en": "Everyday UPI users, small merchants, and senior citizens who check their bank balance on the same UPI app while still on a phone call.",
+        "ta": "தொலைபேசி அழைப்பில் பேசிக்கொண்டே அதே UPI செயலியில் வங்கி Balance பார்க்கும் அனைவரும்."
+      },
+      "family_rule": {
+        "en": "Never type your UPI PIN while talking on the phone—always read the screen amount ('Check Balance' vs 'Paying ₹19,999') before entering PIN.",
+        "ta": "போனில் பேசிக்கொண்டே ஒருபோதும் UPI PIN உள்ளிடாதீர்கள்; திரையில் 'Paying ₹...' என இருக்கிறதா எனப் படித்துப் பாருங்கள்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The Small Bait Credit",
+            "detail": "Scammers send a small deposit (e.g. ₹5,000) or fake credit SMS and immediately call asking you to verify."
+          },
+          {
+            "step": "Act 2 · The 'Check Balance' Cue",
+            "detail": "They ask you to open your UPI app and check your balance right away while keeping you distracted on call."
+          },
+          {
+            "step": "Act 3 · The Hidden ₹19,999 Request",
+            "detail": "At the exact second you expect a PIN screen for checking balance, a larger collect request pops up."
+          },
+          {
+            "step": "Act 4 · Sanchar Saathi Defense",
+            "detail": "DoT Sanchar Saathi advises hanging up, waiting, and checking balance independently via your bank's official passbook."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · சிறிய பண வரவு",
+            "detail": "₹5,000 தவறுதலாக அனுப்பியதாகக் கூறி உடனே அழைத்துச் சரிபார்க்கச் சொல்வார்கள்."
+          },
+          {
+            "step": "கட்டம் 2 · Balance பார்க்கும் தூண்டில்",
+            "detail": "அழைப்பில் பேசிக்கொண்டே UPI செயலியில் Balance பார்க்கச் சொல்வார்கள்."
+          },
+          {
+            "step": "கட்டம் 3 · மறைந்திருக்கும் ₹19,999 கோரிக்கை",
+            "detail": "Balance பார்க்க PIN கேட்பது போல் தோன்றும் நேரத்தில் பெரிய தொகைக்கான கோரிக்கை வரும்."
+          },
+          {
+            "step": "கட்டம் 4 · Sanchar Saathi பாதுகாப்பு",
+            "detail": "அழைப்பைத் துண்டித்து, வங்கிப் பாஸ்புக் மூலம் தனியாக Balance சரிபார்ப்பதே பாதுகாப்பானது."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Expectation Bias: Because you expect the PIN prompt to be 'Check Balance', your brain skips reading the actual transaction amount on screen.",
+        "ta": "எதிர்பார்ப்புப் பிழை: 'Balance பார்க்கத்தானே PIN கேட்கிறது' என்ற எண்ணத்தில் திரையில் உள்ள தொகையைப் படிக்காமல் விடுகிறோம்."
+      },
+      "outcome": {
+        "en": "DoT Sanchar Saathi added Jump Deposit Fraud to its official citizen advisory list alongside Chakshu reporting.",
+        "ta": "DoT Sanchar Saathi இந்த Jump Deposit மோசடியை அதிகாரப்பூர்வ எச்சரிக்கைப் பட்டியலில் சேர்த்துள்ளது."
+      },
+      "lesson": {
+        "en": "Check your balance ONLY after hanging up, and read every word on the UPI PIN screen.",
+        "ta": "அழைப்பைத் துண்டித்த பிறகே Balance பாருங்கள்; PIN திரையில் உள்ளதை முழுமையாகப் படியுங்கள்."
+      },
+      "provenance": {
+        "source_authority": "DoT Sanchar Saathi Citizen Advisory ('Jump Deposit Fraud')",
+        "source_url": "https://sancharsaathi.gov.in/",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-kyc-challan-2026",
+      "episode_tag": {
+        "en": "Ep 07 · Everyday Utility & Traffic Alerts",
+        "ta": "பகுதி 07 · மின்சாரம் & போக்குவரத்து எச்சரிக்கை"
+      },
+      "impact_badge": {
+        "en": "AnyDesk KYC & Fake e-Challan Scams",
+        "ta": "AnyDesk KYC & போலி e-Challan மோசடி"
+      },
+      "related_scenario_id": "in-kyc-screenshare-007",
+      "title": {
+        "en": "'Power Cut at 9:30 PM' & Fake Traffic e-Challan: Two Everyday SMS Traps",
+        "ta": "'இன்று இரவு 9:30-க்கு மின்சாரம் துண்டிப்பு' & போலி போக்குவரத்து அபராதம் (e-Challan)"
+      },
+      "hook": {
+        "en": "How two ordinary-looking SMS messages—one threatening a late-night power cut and another claiming a ₹500 traffic fine—trick families into handing over full phone control.",
+        "ta": "சாதாரண SMS போல வரும் மின்சாரத் துண்டிப்பு மற்றும் ₹500 போக்குவரத்து அபராதச் செய்திகள் எப்படி உங்கள் போனை முழுமையாகக் கைப்பற்றுகின்றன?"
+      },
+      "plain_explain": {
+        "en": "Scammers send panic SMS messages from random 10-digit mobile numbers: either 'Your electricity will be cut tonight at 9:30 PM, call this officer' or 'You have a ₹500 traffic e-Challan, pay via this link/app'. On the call, they tell you to install AnyDesk/QuickSupport and read a 9-digit code—which lets them watch your phone screen and steal every OTP and bank password!",
+        "ta": "தனிநபர் 10-இலக்க மொபைல் எண்ணிலிருந்து 'இன்று இரவு 9:30 மணிக்கு மின்சாரம் துண்டிக்கப்படும், இந்த எண்ணிற்கு அழைக்கவும்' அல்லது '₹500 போக்குவரத்து அபராதம் உள்ளது, இந்த இணைப்பில் கட்டவும்' என SMS வரும். அழைத்தால் AnyDesk செயலியை நிறுவச் சொல்லி உங்கள் போன் திரையைப் பார்த்து OTP-களைத் திருடுவார்கள்."
+      },
+      "who_is_targeted": {
+        "en": "Homeowners, vehicle owners, and elderly parents who worry about sudden power cuts or unpaid traffic fines.",
+        "ta": "வீட்டு உரிமையாளர்கள், வாகன ஓட்டிகள் மற்றும் திடீர் மின்வெட்டு அல்லது அபராதத்திற்கு அஞ்சும் பெற்றோர்கள்."
+      },
+      "family_rule": {
+        "en": "Never call a 10-digit personal mobile number from an electricity/bank SMS, and never share a screen-sharing code (AnyDesk/TeamViewer) with anyone.",
+        "ta": "மின்வாரிய/வங்கி SMS-ல் உள்ள 10-இலக்க தனிநபர் எண்ணிற்கு அழைக்காதீர்கள்; AnyDesk திரைப் பகிர்வு எண்ணை யாருக்கும் கொடுக்காதீர்கள்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The Deadline SMS",
+            "detail": "An SMS from a personal mobile number threatens power disconnection tonight or a court-bound traffic fine."
+          },
+          {
+            "step": "Act 2 · Screen-Share or Fake Link",
+            "detail": "The scammer either asks you to install AnyDesk/QuickSupport or sends a fake `parivahan` link / `.apk` file."
+          },
+          {
+            "step": "Act 3 · Live Credential Capture",
+            "detail": "While you make a '₹10 verification payment', the scammer watches your screen or captures your card/UPI/OTP details."
+          },
+          {
+            "step": "Act 4 · Official Verification",
+            "detail": "Always verify bills on your official state EB portal/app and traffic fines only on `echallan.parivahan.gov.in`."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · அவசர SMS எச்சரிக்கை",
+            "detail": "தனிநபர் எண்ணிலிருந்து இரவு மின்சாரத் துண்டிப்பு அல்லது போக்குவரத்து அபராத SMS வரும்."
+          },
+          {
+            "step": "கட்டம் 2 · திரைப் பகிர்வு அல்லது போலி இணைப்பு",
+            "detail": "AnyDesk நிறுவச் சொல்வார்கள் அல்லது போலி `parivahan` இணைப்பு / `.apk` அனுப்புவார்கள்."
+          },
+          {
+            "step": "கட்டம் 3 · நேரடி OTP திருட்டு",
+            "detail": "₹10 கட்டணம் செலுத்தச் சொல்லி உங்கள் திரை மூலம் வங்கி விவரங்களைத் திருடுவார்கள்."
+          },
+          {
+            "step": "கட்டம் 4 · அதிகாரப்பூர்வ சரிபார்ப்பு",
+            "detail": "மின் கட்டணத்தை அதிகாரப்பூர்வ மின்வாரிய செயலியிலும், அபராதத்தை `echallan.parivahan.gov.in`-லும் மட்டுமே சரிபாருங்கள்."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Same-Night Urgency: Threatening a power cut at 9:30 PM makes families panic and act fast instead of waiting to check the official electricity office.",
+        "ta": "அதே இரவு 9:30 மணி என்ற அவசரத்தால் குடும்பத்தினர் பதற்றமடைந்து உண்மையைச் சரிபார்க்காமல் ஏமாந்துவிடுகிறார்கள்."
+      },
+      "outcome": {
+        "en": "RBI, DoT Sanchar Saathi, and State Police Cyber Crime Wings issue regular alerts warning against screen-sharing apps and fake e-Challan links.",
+        "ta": "RBI, Sanchar Saathi மற்றும் மாநில சைபர் கிரைம் காவல்துறை திரைப் பகிர்வு செயலிகள் மற்றும் போலி e-Challan குறித்துத் தொடர்ந்து எச்சரிக்கின்றன."
+      },
+      "lesson": {
+        "en": "Official utilities never demand remote screen access (AnyDesk) or send urgent personal mobile numbers.",
+        "ta": "அரசுத் துறைகள் ஒருபோதும் AnyDesk திரைப் பகிர்வு கேட்காது."
+      },
+      "provenance": {
+        "source_authority": "DoT Sanchar Saathi & RBI Kehta Hai Advisories",
+        "source_url": "https://sancharsaathi.gov.in/",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-mule-job-2026",
+      "episode_tag": {
+        "en": "Ep 08 · Money Mules & Fake Jobs (2026)",
+        "ta": "பகுதி 08 · போலி வேலை & Money Mule (2026)"
+      },
+      "impact_badge": {
+        "en": "32.08 Lakh Mule Accounts Flagged (I4C)",
+        "ta": "32.08 லட்சம் Mule கணக்குகள் முடக்கம் (I4C)"
+      },
+      "related_scenario_id": "in-mule-job-011",
+      "title": {
+        "en": "High-Package Simple Jobs That Turn Job Seekers Into 'Money Mules'",
+        "ta": "அதிக சம்பள எளிய வேலை: இளைஞர்களை 'Money Mule'-ஆக மாற்றும் மோசடி"
+      },
+      "hook": {
+        "en": "How fake job portals and WhatsApp recruiters promise ₹65,000/month for easy work—only to harvest bank accounts, freeze innocent citizens' savings, and trigger Supreme Court intervention.",
+        "ta": "மாதம் ₹65,000 சம்பளம் என ஆசை காட்டி வங்கிக் கணக்குகளைப் பறித்து, அப்பாவி இளைஞர்களைக் குற்றவாளிகளாக்கும் 'Money Mule' வலைப்பின்னல்."
+      },
+      "plain_explain": {
+        "en": "Scammers need Indian bank accounts to receive stolen money from victims and move it quickly before police freeze it. So they post fake high-paying simple jobs ('Payment Coordinator' or 'Data Entry — ₹65,000/month'). They tell job seekers: 'Give us your bank account, ATM card, or receive client money in your account and forward it for a 5% commission.' The moment a victim reports to 1930, police trace the money straight to YOUR bank account!",
+        "ta": "மோசடியாளர்கள் திருடிய பணத்தை உடனே எடுக்கப் பிறருடைய வங்கிக் கணக்குகளைப் பயன்படுத்துவார்கள். அதற்காக 'மாதம் ₹65,000 எளிய வேலை' எனப் போலி விளம்பரம் செய்து, உங்கள் வங்கிக் கணக்கு, ATM கார்டு அல்லது உங்கள் கணக்கில் வரும் பணத்தை வேறு கணக்கிற்கு மாற்றச் சொல்வார்கள். பாதிக்கப்பட்டவர் 1930-ல் புகார் அளித்தவுடன் காவல்துறை உங்கள் வங்கிக் கணக்கை முடக்கி உங்கள் மீது வழக்குப் போடும்!"
+      },
+      "who_is_targeted": {
+        "en": "Fresh graduates, college students, gig workers, and job seekers looking for high-paying remote work on job portals and Telegram.",
+        "ta": "பட்டதாரிகள், கல்லூரி மாணவர்கள் மற்றும் இணையத்தில் அதிக சம்பள வேலை தேடுபவர்கள்."
+      },
+      "family_rule": {
+        "en": "NEVER rent out your bank account, share netbanking/ATM cards, or forward stranger money for a 'commission'—it is a crime under Indian law.",
+        "ta": "கமிஷனுக்காக உங்கள் வங்கிக் கணக்கை யாருக்கும் வாடகைக்கு விடாதீர்கள்; பிறர் பணத்தை உங்கள் கணக்கு வழியாக மாற்றாதீர்கள்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The High-Package Lure",
+            "detail": "Fake recruiters offer ₹50,000–₹85,000/month for 2 hours of daily work with zero interview."
+          },
+          {
+            "step": "Act 2 · Harvesting Bank Details",
+            "detail": "They ask for existing netbanking/ATM credentials or coach recruits to open a fresh zero-balance account and hand over the welcome kit."
+          },
+          {
+            "step": "Act 3 · Rapid Layering",
+            "detail": "Fraud proceeds from Digital Arrest and UPI scams pass through the account within minutes."
+          },
+          {
+            "step": "Act 4 · Freeze & Suspect Registry",
+            "detail": "I4C's Suspect Registry has flagged 32.08 lakh Layer-1 mule accounts, blocking ₹25,698 crore (PRID 2297626)."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · அதிக சம்பள ஆசை",
+            "detail": "நேர்முகத் தேர்வின்றி தினமும் 2 மணி நேர வேலைக்கு ₹50,000–₹85,000 சம்பளம் என அழைப்பார்கள்."
+          },
+          {
+            "step": "கட்டம் 2 · வங்கி விவரங்கள் சேகரிப்பு",
+            "detail": "வங்கி உள்நுழைவு, ATM கார்டு அல்லது புதிய கணக்கு திறந்து அதன் கிட்-ஐக் கொடுக்கச் சொல்வார்கள்."
+          },
+          {
+            "step": "கட்டம் 3 · திருட்டுப் பணப் பரிமாற்றம்",
+            "detail": "பிற மோசடிகளில் திருடப்பட்ட பணம் சில நிமிடங்களில் இந்தக் கணக்கு வழியாக மாற்றப்படும்."
+          },
+          {
+            "step": "கட்டம் 4 · கணக்கு முடக்கம்",
+            "detail": "I4C-யின் Suspect Registry 32.08 லட்சம் Mule கணக்குகளைக் கண்டறிந்து ₹25,698 கோடியைத் தடுத்துள்ளது."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Economic Hope + Plausible Cover Story: Calling illegal money-laundering 'remote payroll processing' convinces desperate job seekers that handling third-party cash is normal.",
+        "ta": "வேலைத் தேவையையும் நம்பகமான கதையையும் பயன்படுத்தி, சட்டவிரோதப் பணப் பரிமாற்றத்தைச் சாதாரண அலுவலக வேலையாக நம்ப வைக்கிறார்கள்."
+      },
+      "outcome": {
+        "en": "On Aug 4, 2026, the Supreme Court of India directed RBI to circulate a national SOP for handling mule and cyber-fraud-linked accounts alongside I4C's Suspect Registry.",
+        "ta": "ஆகஸ்ட் 4, 2026 அன்று இந்திய உச்ச நீதிமன்றம் Mule வங்கிக் கணக்குகளைக் கையாள RBI தேசிய SOP வெளியிட உத்தரவிட்டது."
+      },
+      "lesson": {
+        "en": "Your bank account is YOUR legal responsibility. Never sell, rent, or share it for any job offer.",
+        "ta": "உங்கள் வங்கிக் கணக்கு உங்கள் சட்டப் பொறுப்பு—எந்த வேலைக்காகவும் அதைப் பகிராதீர்கள்."
+      },
+      "provenance": {
+        "source_authority": "MHA I4C (PRID 2297626) & Supreme Court Mule Order (Aug 2026)",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297626",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-crypto-discord-2026",
+      "episode_tag": {
+        "en": "Ep 09 · Fake Crypto, Freelance & Discord (2026)",
+        "ta": "பகுதி 09 · போலி கிரிப்டோ, ஃப்ரீலான்ஸ் & Discord"
+      },
+      "impact_badge": {
+        "en": "Withdrawal-Fee & Token-Theft Playbook",
+        "ta": "பணம் எடுப்புக் கட்டணம் & டோக்கன் திருட்டு"
+      },
+      "related_scenario_id": "in-crypto-freelance-012",
+      "title": {
+        "en": "Fake Crypto Sites, Freelance Portals & Discord Developer Traps",
+        "ta": "போலி கிரிப்டோ, ஃப்ரீலான்ஸ் தளங்கள் & Discord டெவலப்பர் பொறிகள்"
+      },
+      "hook": {
+        "en": "How international fraud rings build realistic fake crypto/freelancing dashboards and target Discord communities with fake jobs, QR hijacks, and InfoStealer repos.",
+        "ta": "போலி கிரிப்டோ/ஃப்ரீலான்ஸ் தளங்கள் மற்றும் Discord-ல் போலி வேலை, QR ஹைஜாக், InfoStealer மூலம் பணம் மற்றும் கணக்குகளைத் திருடும் நவீன மோசடிகள்."
+      },
+      "plain_explain": {
+        "en": "Two tricks target ambitious youth and techies today: First, fake crypto trading or freelancing websites show huge fake earnings (₹1,80,000!) on your screen—and then force you to pay 'TDS tax' or 'wallet verification fees' to withdraw, stealing every rupee you deposit. Second, on Discord, scammers use hacked friend accounts to offer high-paying remote jobs or say 'I accidentally reported you,' tricking you into scanning a Discord login QR code or running malware disguised as a game or coding test.",
+        "ta": "இன்று இரண்டு பெரிய பொறிகள் உள்ளன: 1) போலி கிரிப்டோ அல்லது ஃப்ரீலான்ஸ் தளங்களில் ₹1,80,000 லாபம் இருப்பதாகக் காட்டி, அதை எடுக்க 'TDS வரி' கட்டச் சொல்லி உங்கள் பணத்தைத் திருடுவார்கள். 2) Discord-ல் ஹேக் செய்யப்பட்ட நண்பர் கணக்கிலிருந்து அதிக சம்பள வேலை அல்லது 'தவறுதலாகப் புகார் கொடுத்துவிட்டேன்' எனக் கூறி Discord QR ஸ்கேன் செய்யவோ போலி கோப்பை இயக்கவோ வைத்துக் கணக்கையும் பணத்தையும் திருடுவார்கள்."
+      },
+      "who_is_targeted": {
+        "en": "Freelancers, crypto investors, college coders, gamers, and Discord server moderators.",
+        "ta": "ஃப்ரீலான்ஸர்கள், கிரிப்டோ முதலீட்டாளர்கள், கல்லூரி மாணவர்கள், கேமர்கள் மற்றும் Discord பயனர்கள்."
+      },
+      "family_rule": {
+        "en": "Real platforms NEVER charge upfront 'TDS' to withdraw earnings; real Discord Staff NEVER DM you or ask you to scan a QR code.",
+        "ta": "பணம் எடுக்க முன்பணம் (TDS) கேட்கும் தளம் போலி; Discord நிர்வாகம் ஒருபோதும் DM-ல் பேசாது, QR ஸ்கேன் செய்யச் சொல்லாது."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · The Polished Trap",
+            "detail": "Deepfake ads, Telegram mentors, or Discord DMs lure victims to `.vip`/`.xyz` crypto/freelance portals or fake job repos."
+          },
+          {
+            "step": "Act 2 · Fabricated Gains or Token Hijack",
+            "detail": "Victims see fake ₹1.8L dashboards (or devs run malicious `postinstall`/`.exe` files or scan a Discord login QR)."
+          },
+          {
+            "step": "Act 3 · Endless Withdrawal Fees",
+            "detail": "Every withdrawal triggers new 'TDS', 'gas fee', or 'AML clearance' demands until the victim stops paying."
+          },
+          {
+            "step": "Act 4 · Evidence & Recovery Path",
+            "detail": "Preserve UTRs, crypto addresses, and chat logs; dial 1930 and file under Financial Fraud on cybercrime.gov.in."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · கவர்ச்சியான பொறி",
+            "detail": "போலி விளம்பரங்கள், Telegram அல்லது Discord DM மூலம் போலி தளம் அல்லது கோப்பிற்கு அழைப்பார்கள்."
+          },
+          {
+            "step": "கட்டம் 2 · போலி லாபம் / டோக்கன் திருட்டு",
+            "detail": "திரையில் போலி லாபம் காட்டப்படும்; அல்லது Discord QR / InfoStealer மூலம் கணக்கு திருடப்படும்."
+          },
+          {
+            "step": "கட்டம் 3 · தொடர் வரி கட்டணங்கள்",
+            "detail": "பணம் எடுக்க TDS, AML எனத் தொடர்ந்து பணம் கட்ட வைப்பார்கள்."
+          },
+          {
+            "step": "கட்டம் 4 · ஆதாரமும் புகாரும்",
+            "detail": "UTR எண்கள் மற்றும் ஸ்கிரீன்ஷாட்களைச் சேமித்து 1930 மற்றும் cybercrime.gov.in-ல் புகாரளிக்கவும்."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Phantom Wealth + Fear of Missing Out: Seeing 'your' ₹1,80,000 balance locked behind a ₹24,000 fee makes victims feel they are rescuing their own money.",
+        "ta": "திரையில் தெரியும் ₹1,80,000 'நம் பணம்' என்ற எண்ணத்தால், அதை மீட்க ₹24,000 கட்டத் தயாராகிவிடுகிறார்கள்."
+      },
+      "outcome": {
+        "en": "FBI IC3, Union Bank of India (Nov 2026), and CERT-In highlight fake crypto/freelance withdrawal-fee scams and Discord token stealers as fast-growing cross-border threats.",
+        "ta": "FBI IC3, Union Bank (நவம்பர் 2026) மற்றும் CERT-In ஆகியவை போலி கிரிப்டோ/ஃப்ரீலான்ஸ் தளங்கள் மற்றும் Discord திருட்டு குறித்து எச்சரித்துள்ளன."
+      },
+      "lesson": {
+        "en": "Never pay a fee to withdraw your own money, never scan Discord QR codes in DMs, and verify crypto entities with FIU-IND/SEBI.",
+        "ta": "பணம் எடுக்கக் கட்டணம் கட்டாதீர்கள்; Discord DM QR-ஐ ஸ்கேன் செய்யாதீர்கள்."
+      },
+      "provenance": {
+        "source_authority": "Union Bank AI Cyber Booklet (Nov 2026) & FBI IC3",
+        "source_url": "https://www.fbi.gov/how-we-can-help-you/victim-services/national-crimes-and-victim-resources/cryptocurrency-job-scams",
+        "verified_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "doc-aeps-2026",
+      "episode_tag": {
+        "en": "Ep 10 · Aadhaar AePS & Biometric Lock",
+        "ta": "பகுதி 10 · ஆதார் AePS & Biometric Lock"
+      },
+      "impact_badge": {
+        "en": "₹459 Cr UPI/AePS Fraud (I4C) · Zero OTP Needed",
+        "ta": "₹459 கோடி AePS/UPI மோசடி · OTP இன்றி திருட்டு"
+      },
+      "related_scenario_id": "in-aeps-biometric-014",
+      "title": {
+        "en": "Zero-OTP Bank Theft: How Fingerprint Cloning Exploits AePS",
+        "ta": "OTP இல்லாமலேயே வங்கிப் பணம் திருட்டு: ஆதார் கைரேகை (AePS) மோசடி"
+      },
+      "hook": {
+        "en": "Why rural and urban citizens alike wake up to debit alerts without ever clicking a link or sharing an OTP—and the 30-second UIDAI lock that stops it cold.",
+        "ta": "எந்த இணைப்பையும் கிளிக் செய்யாமல், OTP சொல்லாமலேயே வங்கிக் கணக்கிலிருந்து பணம் திருடப்படும் AePS மோசடியும், அதைத் தடுக்கும் 30-விநாடி UIDAI Biometric Lock-ம்."
+      },
+      "plain_explain": {
+        "en": "India's Aadhaar Enabled Payment System (AePS) lets anyone withdraw cash at a village micro-ATM using only an Aadhaar number and a fingerprint—no ATM card, no PIN, and no OTP! Criminals steal your Aadhaar number and fingerprint impression from old public property/land registration papers, make a silicone fake thumb, and withdraw ₹10,000 silently. The ONLY complete shield is turning ON 'Biometric Lock' in the official UIDAI Aadhaar App or at myaadhaar.uidai.gov.in.",
+        "ta": "ஆதார் எண்ணும் கைரேகையும் இருந்தால் போதும்—OTP அல்லது ATM கார்டு இல்லாமலேயே Micro-ATM மூலம் பணம் எடுக்கலாம் (AePS). மோசடியாளர்கள் நிலம்/வீடு பத்திரப்பதிவு ஆவணங்களிலிருந்து உங்கள் ஆதார் எண்ணையும் கைரேகை அச்சையும் எடுத்துப் போலி சிலிக்கான் கைரேகை மூலம் பணத்தைத் திருடுகிறார்கள். இதைத் தடுக்க myaadhaar.uidai.gov.in அல்லது அதிகாரப்பூர்வ UIDAI Aadhaar செயலியில் 'Biometric Lock' போட்டு வைப்பதே ஒரே நிரந்தரப் பாதுகாப்பு!"
+      },
+      "who_is_targeted": {
+        "en": "Senior citizens, property owners whose registry papers contain fingerprints, and rural/urban bank account holders with AePS enabled.",
+        "ta": "மூத்த குடிமக்கள், நிலம்/சொத்துப் பத்திரப் பதிவு செய்தவர்கள் மற்றும் AePS வசதி உள்ள அனைத்து வங்கி வாடிக்கையாளர்களும்."
+      },
+      "family_rule": {
+        "en": "Keep Aadhaar Biometrics LOCKED at all times—unlock for 10 minutes only when you personally visit a centre for fingerprint verification.",
+        "ta": "உங்கள் ஆதார் Biometric-ஐ எப்போதும் LOCK செய்து வையுங்கள்; கைரேகை தேவைப்படும் போது மட்டும் 10 நிமிடம் திறந்து பயன்படுத்தவும்."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · Harvesting Public Records",
+            "detail": "Scammers extract Aadhaar numbers and thumb impressions from leaked databases or public property/sub-registrar records."
+          },
+          {
+            "step": "Act 2 · Silicone Fingerprint Cloning",
+            "detail": "Using polymer/silicone molds, criminals replicate the victim's fingerprint."
+          },
+          {
+            "step": "Act 3 · Silent Micro-ATM Withdrawal",
+            "detail": "Money is withdrawn via AePS with zero OTP or phone alert until the debit SMS arrives."
+          },
+          {
+            "step": "Act 4 · UIDAI Biometric Lock Shield",
+            "detail": "Enabling Biometric Lock on UIDAI blocks all fingerprint/iris authentications until you temporarily unlock it."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · ஆவணங்களிலிருந்து திருட்டு",
+            "detail": "பழைய பத்திரப்பதிவு ஆவணங்களிலிருந்து ஆதார் எண் மற்றும் கைரேகையை எடுக்கிறார்கள்."
+          },
+          {
+            "step": "கட்டம் 2 · போலி சிலிக்கான் கைரேகை",
+            "detail": "அந்தக் கைரேகை அச்சைப் போலவே சிலிக்கான் நகல் தயாரிக்கிறார்கள்."
+          },
+          {
+            "step": "கட்டம் 3 · OTP இன்றி பண எடுப்பு",
+            "detail": "Micro-ATM வழியாக OTP இல்லாமலேயே பணத்தை எடுத்துவிடுகிறார்கள்."
+          },
+          {
+            "step": "கட்டம் 4 · UIDAI Biometric Lock பாதுகாப்பு",
+            "detail": "UIDAI தளத்தில் Biometric Lock போட்டால் கைரேகை மூலம் யாரும் பணம் எடுக்க முடியாது."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "False Sense of OTP Safety: People assume 'If I don't share an OTP, my bank is safe'—not realizing AePS bypasses OTPs completely.",
+        "ta": "'நான் யாருக்கும் OTP சொல்லவில்லையே, என் பணம் பாதுகாப்பாக இருக்கும்' என்ற தவறான நம்பிக்கையைப் பயன்படுத்துகிறார்கள்."
+      },
+      "outcome": {
+        "en": "UIDAI rolled out finger-liveness detection and its new Aadhaar App (4M+ downloads in 2026) with offline QR verification and one-tap Biometric Lock.",
+        "ta": "UIDAI கைரேகை உயிரோட்டச் சரிபார்ப்பு (Liveness Detection) மற்றும் புதிய Aadhaar செயலியில் எளிய Biometric Lock வசதியை வழங்கியுள்ளது."
+      },
+      "lesson": {
+        "en": "Lock your Aadhaar Biometrics today at myaadhaar.uidai.gov.in and always share Masked Aadhaar.",
+        "ta": "இன்றே myaadhaar.uidai.gov.in-ல் Biometric Lock போட்டு Masked Aadhaar மட்டுமே பகிருங்கள்."
+      },
+      "provenance": {
+        "source_authority": "Gujarat Cyber Crime / I4C & UIDAI Advisory",
+        "source_url": "https://gujaratcybercrime.org/Aadhaar_AePS_Fraud_Awareness.pdf",
+        "verified_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "doc-trai1600-2026",
+      "episode_tag": {
+        "en": "Ep 11 · TRAI 1600 vs +1 600 Spoofing",
+        "ta": "பகுதி 11 · TRAI 1600 vs +1 600 மோசடி"
+      },
+      "impact_badge": {
+        "en": "95% Spoofed Calls Blocked · Watch '+1 600'",
+        "ta": "95% போலி அழைப்புகள் தடுப்பு · '+1 600' எச்சரிக்கை"
+      },
+      "related_scenario_id": "in-trai1600-spoof-015",
+      "title": {
+        "en": "Why TRAI Launched 1600-Series Bank Calls—And How Scammers Mimic It With '+1 600'",
+        "ta": "TRAI 1600 வங்கி அழைப்பு விதியும் '+1 600' போலி Caller ID தந்திரமும்"
+      },
+      "hook": {
+        "en": "India's telecom regulators mandated 1600/1601 prefixes for banks and blocked 95% of spoofed international calls—so fraudsters switched to lookalike '+1 600' VoIP numbers.",
+        "ta": "வங்கிகளுக்கு TRAI 1600-தொடர் எண்களைக் கட்டாயமாக்கியதைத் தொடர்ந்து, மோசடியாளர்கள் '+1 600' என்ற அமெரிக்க VoIP எண்கள் மூலம் ஏமாற்றும் விதம்."
+      },
+      "plain_explain": {
+        "en": "To help Indians recognize real bank calls, TRAI ordered all banks, mutual funds, and insurers in 2026 to call ONLY from `1600` or `1601` numbers (never random 10-digit mobile numbers). To trick people who know this rule, scammers buy cheap North American internet phone numbers like `+1 6004129810`! At a quick glance, you see `600` and think it is your bank—then they scare you about KYC and ask for your OTP.",
+        "ta": "உண்மையான வங்கி அழைப்புகளை மக்கள் எளிதில் அடையாளம் காண, 2026-ல் TRAI அனைத்து வங்கிகளும் `1600` அல்லது `1601` எண்களில் மட்டுமே அழைக்க வேண்டும் என உத்தரவிட்டது. இந்த விதியைத் தெரிந்தவர்களை ஏமாற்ற, மோசடியாளர்கள் `+1 6004129810` போன்ற வெளிநாட்டு VoIP எண்களை வாங்குகிறார்கள்! அவசரத்தில் `600`-ஐப் பார்த்து வங்கி என நம்பி OTP சொல்லி ஏமாந்துவிடுகிறார்கள்."
+      },
+      "who_is_targeted": {
+        "en": "Informed bank customers who recognize the 1600-series rule and answer `+1 600` calls without checking the `+1` country code.",
+        "ta": "1600-தொடர் வங்கி எண்கள் குறித்துத் தெரிந்த, ஆனால் `+1` குறியீட்டைக் கவனிக்காமல் அழைப்பை எடுக்கும் வங்கி வாடிக்கையாளர்கள்."
+      },
+      "family_rule": {
+        "en": "Real Indian 1600 bank calls NEVER start with `+1`, and NO bank call—even from 1600—will ever ask for your OTP or PIN.",
+        "ta": "உண்மையான 1600 வங்கி அழைப்புகள் `+1` எனத் தொடங்காது; மேலும் 1600 எண்ணிலிருந்து வந்தாலும் வங்கி ஒருபோதும் OTP கேட்காது."
+      },
+      "timeline": {
+        "en": [
+          {
+            "step": "Act 1 · DoT Spoofed Call Crackdown",
+            "detail": "DoT's International Incoming Spoofed Calls Prevention System (Oct 2024) cut spoofed voice traffic by 95% (1.35 Cr/day down to 6 lakh/day)."
+          },
+          {
+            "step": "Act 2 · TRAI 1600 BFSI Mandate (2026)",
+            "detail": "RBI, SEBI, IRDAI, and PFRDA entities migrated transactional calls to `1600`/`1601` (1.15 billion calls in Apr–Jun 2026)."
+          },
+          {
+            "step": "Act 3 · Lookalike '+1 600' VoIP Spoofing",
+            "detail": "Fraudsters buy `+1 600XXXXXX` numbers that visually resemble `1600` on small phone screens."
+          },
+          {
+            "step": "Act 4 · The OTP Verification Rule",
+            "detail": "Never trust Caller ID alone: hang up and dial the toll-free number on your debit card."
+          }
+        ],
+        "ta": [
+          {
+            "step": "கட்டம் 1 · DoT போலி அழைப்புத் தடுப்பு",
+            "detail": "DoT-யின் தடுப்பு அமைப்பு வெளிநாட்டு போலி அழைப்புகளை 95% குறைத்தது."
+          },
+          {
+            "step": "கட்டம் 2 · TRAI 1600 வங்கி விதி (2026)",
+            "detail": "வங்கிகள் மற்றும் நிதி நிறுவனங்கள் `1600`/`1601` எண்களுக்கு மாற்றப்பட்டன."
+          },
+          {
+            "step": "கட்டம் 3 · '+1 600' போலி தந்திரம்",
+            "detail": "திரையில் `1600` போல் தோன்றும் `+1 600XXXXXX` வெளிநாட்டு எண்களைப் பயன்படுத்துகிறார்கள்."
+          },
+          {
+            "step": "கட்டம் 4 · பாதுகாப்பான சரிபார்ப்பு",
+            "detail": "Caller ID-ஐ மட்டும் நம்பாமல் ATM கார்டு பின்புறம் உள்ள எண்ணில் அழைத்துச் சரிபாருங்கள்."
+          }
+        ]
+      },
+      "psychology": {
+        "en": "Perceptual Heuristic Exploitation: Scammers hijack a genuine safety signal (`1600`) by hiding `+1` in front of it.",
+        "ta": "உண்மையான பாதுகாப்பு அடையாளமான `1600`-ஐத் தவறாகப் பயன்படுத்தி மக்களை நம்ப வைக்கிறார்கள்."
+      },
+      "outcome": {
+        "en": "TRAI notified regulations on Sept 25, 2026 protecting verified 1600/1601 lines while banks and DoT warn citizens against `+1 600` VoIP impersonation.",
+        "ta": "TRAI செப்டம்பர் 25, 2026-ல் 1600/1601 பாதுகாப்பை வலுப்படுத்தியதுடன், `+1 600` மோசடி குறித்து வங்கிகள் எச்சரித்துள்ளன."
+      },
+      "lesson": {
+        "en": "Check for `+1`, never share OTPs on any call, and report spoofed calls on Chakshu.",
+        "ta": "`+1` உள்ளதா எனப் பாருங்கள்; எந்த அழைப்பிலும் OTP பகிராமல் Chakshu-ல் புகாரளிக்கவும்."
+      },
+      "provenance": {
+        "source_authority": "TRAI / RBL Bank Safe Banking (Oct 2026) & Superkalam",
+        "source_url": "https://www.rbl.bank.in/blog/banking/safe-banking/spoofed-calls-1600-series-how-to-protect-yourself",
+        "verified_date": "2026-12-14"
+      }
+    }
+  ]
+}

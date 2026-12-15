@@ -1,0 +1,18 @@
+{
+  "mode": "independent_pilot",
+  "orgName": {
+    "en": "Human Hacking Simulator",
+    "ta": "மனித ஹேக்கிங் பயிற்சி தளம்"
+  },
+  "departmentSubtitle": {
+    "en": "Citizen Cyber Awareness Pilot (GIGW 3.0 & DPDP Ready)",
+    "ta": "குடிமக்கள் இணையப் பாதுகாப்பு விழிப்புணர்வு முன்னோடித் தளம்"
+  },
+  "officialLogoUrl": null,
+  "wimContact": "[Web Information Manager - Assign Upon Institutional Adoption]",
+  "emergencyLinks": {
+    "helpline": "1930",
+    "ncrp": "https://cybercrime.gov.in",
+    "chakshu": "https://sancharsaathi.gov.in/sfc"
+  }
+}

@@ -1,0 +1,21 @@
+name: Cyber Awareness Dataset & Security Audit
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+jobs:
+  audit-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate bilingual scenario provenance
+        run: python3 datasets/validate_dataset.py
+      - name: Run STQC security & WCAG 2.1 AA audit
+        run: python3 scripts/audit_security_and_wcag.py
+      - name: Check provenance link health & stage new advisories
+        run: python3 scripts/advisory_sync_and_link_check.py --check-live --sync-feeds

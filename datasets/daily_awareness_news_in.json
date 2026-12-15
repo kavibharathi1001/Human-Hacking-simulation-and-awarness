@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-13",
+  "alerts": [
+    {
+      "id": "news-apk-dec-2026",
+      "published_date": "2026-12-10",
+      "category": "crackdown",
+      "headline": {
+        "en": "49 Arrested Across 8 States in ₹133 Crore Fake Government-App APK Bust",
+        "ta": "₹133 கோடி போலி அரசு செயலி (APK) மோசடி: 8 மாநிலங்களில் 49 பேர் கைது"
+      },
+      "source_authority": "PIB Delhi (PRID 2347847)",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347847"
+    },
+    {
+      "id": "news-npci-upi-2026",
+      "published_date": "2026-09-18",
+      "category": "policy",
+      "headline": {
+        "en": "NPCI Reaffirms Ban on Person-to-Person (P2P) UPI Collect Requests",
+        "ta": "தனிநபர் (P2P) UPI Collect Request தடை: NPCI மீண்டும் உறுதி"
+      },
+      "source_authority": "NPCI Fraud Awareness",
+      "source_url": "https://www.npci.org.in/fraud-awareness"
+    },
+    {
+      "id": "news-cfcfrms-2026",
+      "published_date": "2026-08-11",
+      "category": "defense",
+      "headline": {
+        "en": "Over ₹11,158 Crore Saved via 1930 Helpline & 3,718 Fraud Apps Blocked",
+        "ta": "1930 உதவி எண் மூலம் ₹11,158 கோடி மீட்பு; 3,718 போலி செயலிகள் முடக்கம்"
+      },
+      "source_authority": "PIB Delhi (PRID 2297626)",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297626"
+    },
+    {
+      "id": "news-mule-sop-2026",
+      "date": "10 Dec 2026",
+      "category": "policy",
+      "headline": {
+        "en": "32.08 Lakh Mule Accounts Blocked by I4C Suspect Registry; ₹25,698 Crore Declined",
+        "ta": "I4C Suspect Registry: 32.08 லட்சம் Mule வங்கிக் கணக்குகள் முடக்கம்; ₹25,698 கோடி தடுப்பு"
+      },
+      "summary": {
+        "en": "Fake high-package job offers are used to recruit innocent citizens as 'Money Mules'. Following the Supreme Court's Aug 2026 direction, RBI and I4C enforce strict SOPs to flag and freeze mule accounts.",
+        "ta": "அதிக சம்பள போலி வேலைகள் மூலம் இளைஞர்களின் வங்கிக் கணக்குகளைத் திருட்டுப் பணத்திற்குப் பயன்படுத்தும் கும்பலைத் தடுக்க 32.08 லட்சம் கணக்குகள் முடக்கப்பட்டுள்ளன."
+      },
+      "source_authority": "PIB Delhi (PRID 2297626)",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297626"
+    },
+    {
+      "id": "news-crypto-discord-2026",
+      "date": "26 Nov 2026",
+      "category": "defense",
+      "headline": {
+        "en": "Rise in Fake Crypto Trading Portals, Freelance 'TDS Fee' Scams & Discord Dev Traps",
+        "ta": "போலி கிரிப்டோ தளங்கள், ஃப்ரீலான்ஸ் 'TDS கட்டண' மோசடி & Discord பொறிகள் அதிகரிப்பு"
+      },
+      "summary": {
+        "en": "Union Bank of India (Nov 2026) and FBI IC3 warn against AI-promoted fake crypto sites and remote dev/freelance traps that demand upfront withdrawal fees or steal session tokens.",
+        "ta": "போலி லாபம் காட்டி 'TDS வரி' வசூலிக்கும் போலி கிரிப்டோ/ஃப்ரீலான்ஸ் தளங்கள் மற்றும் Discord டோக்கன் திருட்டு குறித்து எச்சரிக்கை வெளியிடப்பட்டுள்ளது."
+      },
+      "source_authority": "Union Bank AI Cyber Booklet (Nov 2026)",
+      "source_url": "https://www.unionbankofindia.bank.in/pdf/cyber-security-customer-awareness-booklet-vol-vi.pdf"
+    },
+    {
+      "id": "news-trai-1600-2026",
+      "date": "28 Nov 2026",
+      "category": "policy",
+      "headline": {
+        "en": "TRAI 1600 Bank Prefix Hits 1.15 Billion Calls & DoT Cuts Spoofed Traffic by 95%—Watch Out for '+1 600'",
+        "ta": "TRAI 1600 வங்கி அழைப்பு விதி & DoT 95% போலி அழைப்புத் தடுப்பு—'+1 600' எச்சரிக்கை"
+      },
+      "summary": {
+        "en": "While DoT's anti-spoofing system slashed international spoofed calls by 95% and TRAI's 1600-series identifies real banks, scammers now mimic it with '+1 600XXXXXX' VoIP numbers.",
+        "ta": "DoT போலி சர்வதேச அழைப்புகளை 95% குறைத்துள்ள நிலையில், மோசடியாளர்கள் வங்கிகளின் 1600 எண் போல் '+1 600XXXXXX' எண்களில் அழைத்து ஏமாற்றுகின்றனர்."
+      },
+      "source_authority": "RBL Bank Safe Banking (Oct 2026)",
+      "source_url": "https://www.rbl.bank.in/blog/banking/safe-banking/spoofed-calls-1600-series-how-to-protect-yourself"
+    },
+    {
+      "id": "news-uidai-aeps-2026",
+      "date": "17 Apr 2026",
+      "category": "defense",
+      "headline": {
+        "en": "UIDAI Aadhaar App & Biometric Lock: How to Stop Zero-OTP AePS Fingerprint Fraud",
+        "ta": "OTP இல்லாத AePS கைரேகைப் பணத் திருட்டைத் தடுக்கும் UIDAI Biometric Lock"
+      },
+      "summary": {
+        "en": "I4C logged ₹459 crore in UPI/AePS frauds using cloned fingerprints from public property records. Locking biometrics in the UIDAI Aadhaar App stops unauthorized AePS withdrawals cold.",
+        "ta": "பத்திரப்பதிவுக் கைரேகையை நகலெடுத்து OTP இன்றி பணம் திருடும் AePS மோசடியை UIDAI செயலியில் Biometric Lock போட்டுத் தடுக்கலாம்."
+      },
+      "source_authority": "Gujarat Cyber Crime / UIDAI",
+      "source_url": "https://gujaratcybercrime.org/Aadhaar_AePS_Fraud_Awareness.pdf"
+    }
+  ]
+}
