@@ -1,7 +1,7 @@
 # Human Hacking Simulator (India Cyber Awareness Platform)
 
 Bilingual (English + Tamil) civic cybersecurity awareness web application built with **Next.js 15**, **FastAPI**, and **PostgreSQL 16**. Features 18 interactive Duolingo-style social engineering simulations, Scammer Audio Call + Voice Mic (`SpeechRecognition`) roleplay, 11 voice-narrated Case Documentaries, Daily Cyber Awareness Newsroom, and the Global Scam Atlas.
-
+Live : https://human-hacking-simulation-and-awarness-1.onrender.com/
 ## 1. Unzip & Run with Docker
 
 ```bash
